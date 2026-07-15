@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MSc Chemistry — Learning Path</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=JetBrains+Mono&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><span>⚗</span> MSc Chemistry</a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Subjects</a></li>
+          <li><a href="subjects/01-physical-chemistry.html">Start Reading</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="path-badge">5 subjects · MSc syllabus</div>
+    <h1>Master of Science — Chemistry</h1>
+    <p>
+      A structured path through physical chemistry, spectroscopy, organic mechanisms,
+      and environmental chemistry — aligned to the MSc syllabus.
+    </p>
+  </section>
+
+  <section class="learning-path">
+    <div class="path-header">
+      <h2>Learning Path</h2>
+      <div class="path-filters">
+        <button class="filter-btn active" data-level="all">All</button>
+        <button class="filter-btn" data-level="physical">Physical</button>
+        <button class="filter-btn" data-level="spectroscopy">Spectroscopy</button>
+        <button class="filter-btn" data-level="organic">Organic</button>
+        <button class="filter-btn" data-level="environmental">Environmental</button>
+      </div>
+    </div>
+
+    <div class="articles-grid">
+      <a href="subjects/01-physical-chemistry.html" class="article-card" data-level="physical">
+        <div class="card-number">01</div>
+        <div class="card-body">
+          <h3>Physical Chemistry</h3>
+          <p>Math, quantum, thermodynamics</p>
+        </div>
+        <div class="card-meta">
+          <span class="level-tag level-physical">Physical</span>
+        </div>
+      </a>
+
+      <a href="subjects/02-chy-804-spectroscopy.html" class="article-card" data-level="spectroscopy">
+        <div class="card-number">02</div>
+        <div class="card-body">
+          <h3>CHY-804 Spectroscopy</h3>
+          <p>60 Hrs</p>
+        </div>
+        <div class="card-meta">
+          <span class="level-tag level-spectroscopy">Spectroscopy</span>
+          <span class="read-time">60 Hrs</span>
+        </div>
+      </a>
+
+      <a href="subjects/03-chy-901-application-spectroscopy.html" class="article-card" data-level="spectroscopy">
+        <div class="card-number">03</div>
+        <div class="card-body">
+          <h3>CHY-901 Application of Spectroscopy</h3>
+          <p>60 Hrs</p>
+        </div>
+        <div class="card-meta">
+          <span class="level-tag level-spectroscopy">Spectroscopy</span>
+          <span class="read-time">60 Hrs</span>
+        </div>
+      </a>
+
+      <a href="subjects/04-organic-reaction-mechanisms.html" class="article-card" data-level="organic">
+        <div class="card-number">04</div>
+        <div class="card-body">
+          <h3>Organic Reaction Mechanisms</h3>
+          <p>Substitution through elimination</p>
+        </div>
+        <div class="card-meta">
+          <span class="level-tag level-organic">Organic</span>
+        </div>
+      </a>
+
+      <a href="subjects/05-chy-1002-environmental-chemistry.html" class="article-card" data-level="environmental">
+        <div class="card-number">05</div>
+        <div class="card-body">
+          <h3>CHY-1002 Environmental Chemistry</h3>
+          <p>60 Hrs</p>
+        </div>
+        <div class="card-meta">
+          <span class="level-tag level-environmental">Environmental</span>
+          <span class="read-time">60 Hrs</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>MSc Chemistry — a guided path through the syllabus</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
