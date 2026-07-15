@@ -508,6 +508,79 @@ nav a:hover, nav a.active { color: var(--text-primary); }
   margin-bottom: 0.5rem;
 }
 
+/* Master's exam deep dives */
+.exam-dive {
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.4rem 1.4rem;
+  background: var(--bg-elevated);
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  border-radius: var(--radius);
+}
+
+.exam-dive > .exam-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.65rem;
+}
+
+.exam-dive h4 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  margin: 1.1rem 0 0.45rem;
+  color: var(--text-primary);
+}
+
+.exam-dive h4:first-of-type { margin-top: 0.25rem; }
+
+.exam-dive p {
+  margin: 0 0 0.65rem;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.exam-dive ul, .exam-dive ol {
+  margin: 0.35rem 0 0.75rem;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.exam-dive li { margin-bottom: 0.4rem; }
+
+.exam-dive .exam-q {
+  margin: 0.75rem 0;
+  padding: 0.85rem 1rem;
+  background: var(--accent-soft);
+  border-radius: 8px;
+  border-left: 3px solid var(--accent);
+}
+
+.exam-dive .exam-q strong {
+  color: var(--accent);
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.exam-dive .trap {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: var(--rose);
+}
+
+.exam-dive .trap strong { color: var(--rose); }
+
+.exam-dive .math-block {
+  margin: 0.75rem 0;
+}
+
 .theorem-box {
   margin: 1.75rem 0;
   padding: 1.25rem 1.5rem;
