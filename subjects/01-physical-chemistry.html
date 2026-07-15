@@ -65,6 +65,29 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Every major physical chemistry equation either involves a rate of change (derivative) or a sum over many contributions (integral) — master these three tools first.</p>
         </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Master the standard rules: <span class="math">d(uv) = u dv + v du</span>, quotient and chain rules, and integration by parts <span class="math">∫u dv = uv − ∫v du</span>. Gaussian integrals <span class="math">∫₀^∞ e^(−ax²) dx = ½√(π/a)</span> and <span class="math">∫₀^∞ x² e^(−ax²) dx = ¼√(π/a³)</span> appear in partition functions and the harmonic oscillator. Logarithmic differentiation converts products into sums: <span class="math">d(ln f) = df/f</span>, essential for deriving van't Hoff and Clausius–Clapeyron equations. Know definite integrals of polynomials, exponentials, and <span class="math">1/x</span> (giving ln).</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Product, quotient, chain rules; integration by parts and substitution.</li>
+            <li>Gaussian integrals and their role in statistical mechanics normalisation.</li>
+            <li>Logarithm laws: ln(ab) = ln a + ln b; d(ln x) = dx/x; ln K links ΔG° and equilibrium.</li>
+            <li>Leibniz rule for differentiating under the integral sign (occasionally tested).</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Evaluate <span class="math">∫₀^∞ x² e^(−βx²) dx</span> and hence write the translational partition function per dimension for a particle of mass m at temperature T. (8 marks)<br>
+            <em>Answer outline:</em> Substitute a = β; use standard result = ¼√(π/β³). For translation, β = m/2kT; one-dimensional q<sub>trans</sub> = (2πmkT/h²)^(1/2); mention extension to 3D as product of three identical factors.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Differentiate <span class="math">f(x) = x^x</span> using logarithmic differentiation. (4 marks)<br>
+            <em>Answer sketch:</em> ln f = x ln x → f'/f = ln x + 1 → f' = x^x(ln x + 1).
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Forgetting the Jacobian factor when changing variables in integrals (e.g., spherical vs Cartesian coordinates in partition-function derivations).</p>
+        </div>
 
         <h3>B. Partial differentiation</h3>
         <p>Partial differentiation</p>
@@ -79,6 +102,29 @@
             <li>Maxwell relations in thermodynamics are built entirely from partial derivatives of state functions.</li>
           </ul>
           <p class="remember"><strong>Remember:</strong> Partial derivatives are the language of thermodynamics — every Maxwell relation is a statement about holding certain variables constant.</p>
+        </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>For <span class="math">f(x,y,z)</span>, the partial derivative <span class="math">(∂f/∂x)_y</span> treats y, z as constants. The total differential is <div class="math-block">df = (∂f/∂x)_y dx + (∂f/∂y)_x dy + (∂f/∂z)_x,y dz</div> Mixed partials are equal if f is well-behaved (Schwarz theorem): <span class="math">∂²f/∂x∂y = ∂²f/∂y∂x</span>. In thermodynamics, natural variables define conjugate pairs: (T, S), (P, V), (μ, n). Maxwell relations follow from the equality of mixed second derivatives of U, H, G, or A.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Notation: subscripts denote variables held constant.</li>
+            <li>Total differential and exactness condition ∂M/∂y = ∂N/∂x.</li>
+            <li>Maxwell relations from (∂²G/∂T∂P) = (∂²G/∂P∂T), e.g. <span class="math">−(∂S/∂P)_T = (∂V/∂T)_P</span>.</li>
+            <li>Euler reciprocity and cyclic rule for relating (∂x/∂y)_z via other variables.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Starting from dG = −S dT + V dP + μ dn, derive the four Maxwell relations for G(T, P, n). (10 marks)<br>
+            <em>Answer outline:</em> Write dG as M dT + N dP + …; identify M = −S, N = V; equate ∂M/∂P = ∂N/∂T, etc.; list all four cross-derivative equalities with correct subscripts.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            If <span class="math">P = nRT/V</span>, find <span class="math">(∂P/∂T)_V</span> and <span class="math">(∂P/∂V)_T</span>. (4 marks)<br>
+            <em>Answer sketch:</em> (∂P/∂T)_V = nR/V; (∂P/∂V)_T = −nRT/V².
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Confusing which variables are held constant when converting between (∂T/∂P)_S and (∂T/∂P)_H — always write the full differential first.</p>
         </div>
 
         <h3>C. Exact and inexact differentials with their applications in thermodynamic properties</h3>
@@ -95,6 +141,29 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> If a differential is exact, its variable is a state function; if inexact, it is a path function — this distinction underpins the First Law (dU = δq + δw).</p>
         </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>A differential <span class="math">M dx + N dy</span> is exact iff <span class="math">(∂M/∂y)_x = (∂N/∂x)_y</span>, then ∃f with df = M dx + N dy. State functions (U, H, G, S) have exact differentials; heat δq and work δw are inexact. The First Law: <div class="math-block">dU = δq + δw</div> For a reversible process at constant T: δw = −P dV, δq = T dS. Cyclic integrals: ∮dU = 0 but ∮δq ≠ 0 in general (equals −w for a cycle). Entropy dS is exact for reversible paths; for irreversible processes use Clausius inequality dS ≥ δq_rev/T.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Exactness test and distinction state vs path functions.</li>
+            <li>δ notation for inexact differentials; d for exact.</li>
+            <li>First Law in differential form; reversible heat δq = T dS.</li>
+            <li>Cycle integral of exact differential is zero; area under PV diagram gives work.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Show that <span class="math">(y² + 2xy) dx + (x² + 2xy) dy</span> is exact, find the potential function, and evaluate ∮δq for a cyclic process where δq = C dT (C = heat capacity). (8 marks)<br>
+            <em>Answer outline:</em> Check ∂M/∂y = 2y + 2x = ∂N/∂x; integrate M w.r.t. x → f = xy² + x²y + g(y); match ∂f/∂y; cyclic ∮C dT = 0 only if T returns to initial value (state function T), but δq itself is inexact — net q = ΔU − w over cycle.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Compare dU and δq: which is exact? Why can two different paths between same states give different q but same ΔU? (5 marks)<br>
+            <em>Answer sketch:</em> dU exact (state function); δq inexact; ΔU path-independent; q depends on path because work differs.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Writing dS = δq/T for irreversible processes — must use reversible path or inequality dS ≥ δq/T.</p>
+        </div>
 
         <h3>D. Addition and multiplication of Matrix</h3>
         <p>Addition and multiplication of Matrix</p>
@@ -109,6 +178,29 @@
             <li>Determinants and eigenvalues (next-level use) tell you whether a matrix is invertible and what its special directions are.</li>
           </ul>
           <p class="remember"><strong>Remember:</strong> Hückel theory and secular equations are solved by setting up and diagonalising a matrix — matrix multiplication is the engine behind MO calculations.</p>
+        </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Matrices add element-wise; product AB exists only if columns of A = rows of B, with <span class="math">(AB)_{ij} = Σ_k A_{ik}B_{kj}</span>. Generally AB ≠ BA. In quantum chemistry, operators are matrices in a chosen basis; <span class="math">Hψ = Eψ</span> becomes a secular equation <span class="math">(H − ES)c = 0</span>, solvable when det(H − ES) = 0. Eigenvalues E give orbital energies; eigenvectors c are MO coefficients. For symmetric H, eigenvectors are orthogonal. Determinant |A| ≠ 0 iff A is invertible.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Dimension compatibility for multiplication; non-commutativity.</li>
+            <li>Secular determinant det(H − ES) = 0 for eigenvalues.</li>
+            <li>Normalisation: c†c = 1; orthogonality of distinct eigenvectors of Hermitian H.</li>
+            <li>Hückel matrix: diagonal α, off-diagonal β for adjacent carbons; solve 2×2 or 3×3 systems.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            For ethylene π-system (2×2 Hückel matrix with H<sub>11</sub> = H<sub>22</sub> = α, H<sub>12</sub> = β), set up the secular equation, find energies and normalised coefficients. (10 marks)<br>
+            <em>Answer outline:</em> det|α−E β; β α−E| = 0 → (α−E)² − β² = 0 → E = α ± β; bonding E = α + β, c₁ = c₂ = 1/√2; antibonding E = α − β, c₁ = −c₂ = 1/√2.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Multiply A = [[1,2],[0,3]] by B = [[2,1],[1,0]] and verify AB ≠ BA. (4 marks)<br>
+            <em>Answer sketch:</em> AB = [[4,1],[3,0]]; BA = [[2,2],[0,0]]; different → non-commutative.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Multiplying matrices in wrong order when applying operators (e.g., ⟨ψ|H|ψ⟩ requires consistent bra-ket dimensions).</p>
         </div>
 
         <h3>E. Permutation and Combination</h3>
@@ -125,6 +217,29 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Stirling's approximation (ln N! ≈ N ln N − N) turns combinatorial counts into manageable thermodynamic expressions.</p>
         </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Permutations <span class="math">^N P_r = N!/(N−r)!</span> count ordered arrangements; combinations <span class="math">^N C_r = N!/[r!(N−r)!]</span> count unordered selections. In statistical mechanics, distributing N distinguishable particles among g degenerate levels gives <span class="math">W = g^N</span> (Boltzmann) or more generally multinomial counts. Stirling's approximation <div class="math-block">ln N! ≈ N ln N − N + ½ ln(2πN)</div> converts factorials to continuous functions for maximising W subject to constraints Σnᵢ = N and Σnᵢεᵢ = U via Lagrange multipliers — yielding the Boltzmann distribution.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Formulae for <sup>N</sup>P<sub>r</sub> and <sup>N</sup>C<sub>r</sub>; relation <sup>N</sup>C<sub>r</sup> = <sup>N</sup>C<sub>N−r</sub>.</li>
+            <li>Thermodynamic probability W and its link to entropy S = k ln W.</li>
+            <li>Stirling approximation and when it is valid (large N).</li>
+            <li>Multinomial coefficient for distributing particles among energy levels.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Show how maximising ln W for N distinguishable particles with constraints of fixed N and U leads to nᵢ = N e^(−βεᵢ)/Q. (10 marks)<br>
+            <em>Answer outline:</em> W = N!/∏nᵢ!; ln W ≈ N ln N − Σ nᵢ ln nᵢ; maximise with Lagrange multipliers α, β; ∂/∂nᵢ = 0 → ln nᵢ = −α − βεᵢ; exponentiate; normalise with Q = Σ e^(−βεᵢ).
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            How many ways can 5 Fermions occupy 10 single-particle states? Compare with Bose-Einstein case. (5 marks)<br>
+            <em>Answer sketch:</em> Fermions: at most one per state → <sup>10</sup>C<sub>5</sub> = 252; Bosons: unlimited occupancy → stars-and-bars / (N+g−1)!/(N!(g−1)!) or state-by-state counting.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Using distinguishable-particle formula (N!) for indistinguishable Fermions or Bosons — must apply correct quantum statistics.</p>
+        </div>
 
         <h3>F. Probability</h3>
         <p>Probability</p>
@@ -139,6 +254,29 @@
             <li>Ensemble averages in statistical thermodynamics are weighted sums over probabilities of microstates.</li>
           </ul>
           <p class="remember"><strong>Remember:</strong> The most probable distribution (Boltzmann distribution) maximises W subject to constraints — probability is not optional in statistical thermodynamics, it is the foundation.</p>
+        </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Probability axioms: 0 ≤ P ≤ 1, ΣP = 1. Conditional probability <span class="math">P(A|B) = P(A∩B)/P(B)</span>. In QM, <span class="math">P(x) = |ψ(x)|²</span> normalised over all space. Ensemble average ⟨A⟩ = Σᵢ Pᵢ Aᵢ; for continuous distributions ⟨A⟩ = ∫ρ(a)a da. Boltzmann probability <span class="math">Pᵢ = e^(−εᵢ/kT)/Q</span> maximises entropy at fixed U. Standard deviation σ = √(⟨A²⟩ − ⟨A⟩²) quantifies fluctuations; for ideal gas energy, relative fluctuation ∝ N^(−1/2).</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Addition and multiplication rules; conditional probability and Bayes' theorem.</li>
+            <li>|ψ|² as probability density; normalisation ∫|ψ|² dτ = 1.</li>
+            <li>Ensemble averages in canonical ensemble; fluctuation formulae.</li>
+            <li>Most probable vs mean distribution (distinguish in large systems they coincide).</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Derive the canonical ensemble probability distribution Pᵢ = e^(−βεᵢ)/Q starting from maximising entropy S = −k Σ Pᵢ ln Pᵢ subject to ΣPᵢ = 1 and ΣPᵢεᵢ = ⟨E⟩. (10 marks)<br>
+            <em>Answer outline:</em> Lagrange multipliers λ, β; ∂/∂Pᵢ[−kΣPᵢ ln Pᵢ − λΣPᵢ − βΣPᵢεᵢ] = 0 → ln Pᵢ = −1 − λ/k − βεᵢ/k; exponentiate; identify Q; state β = 1/kT.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            For a particle in 1D box ground state ψ = √(2/L) sin(πx/L), find probability of finding particle in 0 ≤ x ≤ L/2. (5 marks)<br>
+            <em>Answer sketch:</em> P = ∫₀^(L/2) (2/L) sin²(πx/L) dx = ½ (by symmetry of sin² over half box).
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Confusing probability density with probability — must multiply |ψ|² by dx and integrate over a region.</p>
         </div>
       </section>
 
@@ -165,6 +303,29 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Quantisation is not an assumption — it falls out of solving the Schrödinger equation with appropriate boundary conditions.</p>
         </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Time-independent SE: <span class="math">Ĥψ = Eψ</span>. Postulates: observables → Hermitian operators; measurement → eigenvalues; state → |ψ|². Particle in 1D box (0 to L): <div class="math-block">E_n = n²h²/(8mL²), ψ_n = √(2/L) sin(nπx/L), n = 1,2,3,…</div> Harmonic oscillator: E_v = (v + ½)hν; zero-point energy ½hν. Rigid rotor: E_J = J(J+1)ℏ²/(2I), J = 0,1,2,… Hydrogen atom: E_n = −13.6 eV/n²; quantum numbers n, l, m; radial + angular parts yield s, p, d orbitals.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Boundary conditions → quantisation (ψ = 0 at walls for box).</li>
+            <li>Node structure: n − 1 nodes for box; orthogonality of eigenfunctions.</li>
+            <li>HO energy spacing hν; rotor degeneracy 2J + 1.</li>
+            <li>H-atom: l = 0,…,n−1; m = −l,…,+l; Rydberg formula for transitions.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Solve the 1D particle-in-a-box from the Schrödinger equation, derive E_n, normalise ψ_n, and calculate Δx for n = 1. (10 marks)<br>
+            <em>Answer outline:</em> −(ℏ²/2m) d²ψ/dx² = Eψ; ψ = A sin(kx) + B cos(kx); ψ(0) = ψ(L) = 0 → B = 0, kL = nπ; E_n formula; normalisation A = √(2/L); ⟨x⟩ = L/2, ⟨x²⟩ = L²(1/3 − 1/(2π²n²)) for n = 1.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Compare box and HO: which has equally spaced levels? Calculate E₂ − E₁ for box (L = 1 nm, electron). (5 marks)<br>
+            <em>Answer sketch:</em> HO equally spaced (hν); box spacing increases (3E₁ for n=1→2); E₁ ≈ 6.02×10⁻²⁰ J for electron in 1 nm box.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Using n = 0 for box or rotor — boundary conditions forbid n = 0 for infinite well; J = 0 is allowed for rotor.</p>
+        </div>
 
         <h3>B. Approximate methods</h3>
         <p>
@@ -182,6 +343,29 @@
             <li>First-order perturbation: E<sub>1</sub> = ⟨ψ<sub>0</sub>|H'|ψ<sub>0</sub>⟩ — the energy shift equals the expectation value of the perturbation in the unperturbed state.</li>
           </ul>
           <p class="remember"><strong>Remember:</strong> Helium atom calculations use both methods — variation for ground-state energy, perturbation for fine corrections like electron correlation.</p>
+        </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Variation theorem: for any normalised trial ψ, <span class="math">E_trial = ⟨ψ|Ĥ|ψ⟩ ≥ E₀</span>. Linear variation: ψ = Σ cᵢφᵢ; minimise secular determinant. First-order non-degenerate perturbation: <div class="math-block">E_n^(1) = ⟨ψ_n⁰|Ĥ'|ψ_n⁰⟩, ψ_n^(1) = Σ_{k≠n} ⟨ψ_k⁰|Ĥ'|ψ_n⁰⟩/(E_n⁰ − E_k⁰) · ψ_k⁰</div> For helium: unperturbed H = H₁ + H₂; perturbation Ĥ' = e²/(4πε₀r₁₂). First-order energy shift involves 1/r₁₂ expectation over product H-atom orbitals (Z = 2). Variation with trial ψ(1,2) = (Z³/π) exp(−Z(r₁+r₂)) gives E ≈ −77.5 eV (Z_eff ≈ 27/16).</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Variation gives upper bound; equality iff ψ = exact ground state.</li>
+            <li>Perturbation expansion E = E⁰ + λE¹ + λ²E² + …; ψ = ψ⁰ + λψ¹ + …</li>
+            <li>Degenerate perturbation: secular equation in degenerate subspace.</li>
+            <li>Helium: electron-electron repulsion as perturbation; variational Z optimisation.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            State and prove the variation theorem. Apply a trial function ψ = N e^(−αr) to hydrogen (nuclear charge Z) and minimise energy to find optimal α and E. (10 marks)<br>
+            <em>Answer outline:</em> Proof: E₀ = ⟨ψ₀|Ĥ|ψ₀⟩ ≤ ⟨ψ|Ĥ|ψ⟩; trial gives E(α) = (ℏ²α²/2m) − Zαe²/(4πε₀); minimise dE/dα = 0 → α = Z/a₀; E = −Z²e²/(8πε₀a₀) = −Z²(13.6 eV).
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            A harmonic oscillator (ω) is perturbed by Ĥ' = λx⁴. Write first-order energy correction. (5 marks)<br>
+            <em>Answer sketch:</em> E^(1) = λ⟨ψ₀|x⁴|ψ₀⟩; use HO matrix elements or ⟨x⁴⟩ = (3/4)(ℏ/mω)² for ground state.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Applying non-degenerate perturbation when levels are degenerate — must diagonalise Ĥ' in degenerate subspace first.</p>
         </div>
 
         <h3>C. Angular momentum</h3>
@@ -201,6 +385,29 @@
             <li>Addition of angular momenta (Clebsch-Gordan coefficients) tells you how to combine l and s into total j.</li>
           </ul>
           <p class="remember"><strong>Remember:</strong> Fermions (electrons) require antisymmetric total wavefunctions — this forces paired spins in orbitals and explains Hund's rule.</p>
+        </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Orbital angular momentum: <span class="math">Ĵ²|l,m⟩ = l(l+1)ℏ²|l,m⟩</span>, <span class="math">Ĵ_z|l,m⟩ = mℏ|l,m⟩</span>; l = 0,1,2,…; m = −l,…,+l. Ladder operators <span class="math">Ĵ_±|l,m⟩ = ℏ√[l(l+1)−m(m±1)]|l,m±1⟩</span>. Spin: s = ½, m_s = ±½. Total j from coupling <span class="math">|j,m_j⟩</span> via Clebsch–Gordan; |l − s| ≤ j ≤ l + s. Pauli principle: antisymmetric total ψ for fermions → symmetric spin requires antisymmetric spatial part and vice versa. Slater determinants enforce antisymmetry.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Commutation [Ĵ_x, Ĵ_y] = iℏĴ_z (and cyclic); Ĵ_± raise/lower m.</li>
+            <li>Spin-orbit coupling splits levels: E_so ∝ L·S → fine structure.</li>
+            <li>Addition of two angular momenta: j = 1 for p¹ configuration (l=1, s=½).</li>
+            <li>Symmetric/antisymmetric ψ; exchange symmetry for identical particles.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Using ladder operators, show that m ranges from −l to +l in steps of 1. For p¹ configuration, list all j, m_j states and derive the <sup>2</sup>P term. (10 marks)<br>
+            <em>Answer outline:</em> Repeated Ĵ_+ on |l,−l⟩ terminates; same for Ĵ_−; p¹: l=1, s=½ → j = 3/2, 1/2; four states for j=3/2, two for j=1/2; total 2(2l+1) = 6 spin-orbitals.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Why can't two electrons in the same spatial orbital have parallel spins? (5 marks)<br>
+            <em>Answer sketch:</em> Same spatial orbital → symmetric spatial part; Pauli requires antisymmetric total ψ → spin must be antisymmetric (singlet, S=0); parallel spins symmetric → forbidden.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Treating spin as literal classical rotation — s is intrinsic; |m_s| = ½ always for electrons.</p>
         </div>
 
         <h3>D. Electronic structure of atoms</h3>
@@ -222,6 +429,29 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Hund's rules predict the ground term: maximise multiplicity, then maximise L, then minimise J (for less-than-half-filled shells).</p>
         </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Russell–Saunders (LS) coupling: L = Σ lᵢ (vector sum), S = Σ sᵢ; term symbol <sup>2S+1</sup>L<sub>J</sub>. Hund's rules: (1) max S, (2) max L, (3) min J if shell &lt; half-filled, max J if &gt; half-filled. For d²: possible terms <sup>3</sup>F, <sup>3</sup>P, <sup>1</sup>G, <sup>1</sup>D, <sup>1</sup>S; ground <sup>3</sup>F. Slater–Condon: E = Σᵢ hᵢ + ½Σᵢⱼ(ij|ij) with Coulomb J and exchange K integrals. Spin-orbit: splits term into J levels. Zeeman: ΔE = m_j g_J μ_B B. Virial theorem: ⟨T⟩ = −½⟨V⟩ for Coulombic systems. Hartree–Fock SCF: iterate until Fock operator self-consistent.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Derive term symbols for p², d², p³ configurations.</li>
+            <li>Hund's rules application; multiplicity 2S + 1.</li>
+            <li>Landé g-factor: g_J = 1 + [J(J+1) + S(S+1) − L(L+1)]/[2J(J+1)].</li>
+            <li>Virial theorem and SCF cycle outline.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Determine all possible term symbols for carbon (p²) and identify the ground term using Hund's rules. Calculate number of microstates. (10 marks)<br>
+            <em>Answer outline:</em> Two equivalent p electrons → L = 0,1,2 → S,P,D; S = 0 or 1 → singlets and triplets: <sup>1</sup>S, <sup>1</sup>P, <sup>1</sup>D, <sup>3</sup>S, <sup>3</sup>P, <sup>3</sup>D; Hund: max S=1, max L=2 → ground <sup>3</sup>P; microstates = (4!)/(2!2!) = 6 for two electrons in 6 spin-orbitals.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            State the virial theorem and use it to find ⟨T⟩ for H-atom ground state (E = −13.6 eV). (5 marks)<br>
+            <em>Answer sketch:</em> ⟨T⟩ = −½⟨V⟩; E = ⟨T⟩ + ⟨V⟩ = ½⟨V⟩; ⟨T⟩ = −E = +13.6 eV.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Applying Hund's third rule with wrong sign for less-than-half-filled vs greater-than-half-filled subshells.</p>
+        </div>
 
         <h3>E. Molecular orbital theory</h3>
         <p>
@@ -240,6 +470,29 @@
             <li>Extended Hückel theory (EHT) applies to both σ and π systems in larger molecules.</li>
           </ul>
           <p class="remember"><strong>Remember:</strong> Cyclobutadiene (4 π e⁻) is antiaromatic and highly reactive; benzene (6 π e⁻) is aromatic and exceptionally stable — Hückel theory explains why.</p>
+        </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Hückel approximation: π electrons only; overlap only between adjacent atoms; secular determinant for cyclic or linear conjugated systems. Energy solutions E_m = α + 2β cos(mπ/N) for linear N-atom chain. Bond order <span class="math">BO = (N_bonding − N_antibonding)/2</span>; charge density q_r = 1 − Σ_occupied |c_{rμ}|². 4n + 2 rule: closed-shell aromaticity when all bonding MOs doubly occupied. Cyclopropenyl cation (2 π): aromatic; cyclobutadiene (4 π): antiaromatic Jahn–Teller distortion; butadiene: 4 MOs, delocalisation lowers energy vs two ethylenes.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Setup Hückel matrix; solve det(H − ES) = 0.</li>
+            <li>Bond order and π charge density calculations.</li>
+            <li>Hückel 4n + 2 aromaticity; 4n antiaromatic instability.</li>
+            <li>Butadiene vs ethylene: delocalisation energy ≈ 0.6|β| per textbook values.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Apply Hückel theory to benzene: construct secular equation, find six π MO energies, identify bonding/antibonding, verify aromaticity, and calculate delocalisation energy. (10 marks)<br>
+            <em>Answer outline:</em> Cyclic 6×6 matrix; energies α + 2β, α + β, α + β, α − β, α − β, α − 2β; three bonding (lowest) hold 6 electrons; closed shell; DE = 2(2β) − 3(2β) comparison with 3 ethylene = 2β stabilisation.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Compare allyl radical and propene: which is more stable and why in MO terms? (5 marks)<br>
+            <em>Answer sketch:</em> Allyl: 3 p orbitals, 3 electrons in bonding + non-bonding MOs; delocalisation stabilises; electron spread over three carbons lowers energy vs localised double bond.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Counting σ electrons toward 4n + 2 — only π electrons in cyclic conjugated p system count.</p>
         </div>
       </section>
 
@@ -270,6 +523,29 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> At equilibrium, ΔG = 0 and chemical potentials are equal across phases — activity and fugacity are the real-world corrections that make this work for non-ideal systems.</p>
         </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Gibbs–Duhem: <span class="math">Σ xᵢ dμᵢ = 0</span> at constant T, P. Partial molar properties: <span class="math">Ḡᵢ = (∂G/∂nᵢ)_{T,P,nⱼ}</span>; integration gives total G = Σ nᵢḠᵢ. Chemical potential μᵢ = μᵢ° + RT ln aᵢ; for ideal gas f = P, for real gas f = γP. Debye–Hückel: <div class="math-block">log γ_± = −A|z₊z₋|√I/(1 + Bâ√I)</div> where I = ½Σcᵢzᵢ² is ionic strength. Excess functions G<sup>E</sup>, H<sup>E</sup>, S<sup>E</sup> quantify non-ideality. Phase rule F = C − P + 2; second-order transitions: ΔS and ΔV continuous but C_P discontinuous (λ-point of He).</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Four laws; ΔG &lt; 0 spontaneity at constant T, P.</li>
+            <li>Partial molar quantities; Gibbs–Duhem relation.</li>
+            <li>Activity, fugacity, and Debye–Hückel limiting law (dilute electrolytes).</li>
+            <li>Excess Gibbs energy and Raoult/Henry limits for solutions.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Derive Gibbs–Duhem equation. For binary solution, show if one component obeys Raoult's law over entire range, the other must too. (10 marks)<br>
+            <em>Answer outline:</em> G = n₁μ₁ + n₂μ₂; dG = n₁dμ₁ + n₂dμ₂ + μ₁dn₁ + μ₂dn₂; at const T,P, dG = Σnᵢdμᵢ; divide by n; x₁dμ₁ + x₂dμ₂ = 0; if component 1 ideal entire range, μ₁ = μ₁° + RT ln x₁ → integrate Gibbs–Duhem → component 2 must be ideal.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Calculate mean ionic activity coefficient for 0.01 M Na₂SO₄ at 25 °C using Debye–Hückel limiting law (given A ≈ 0.509). (5 marks)<br>
+            <em>Answer sketch:</em> I = ½(0.01×1² + 0.02×2²) = 0.045 M; log γ_± = −0.509×2×√0.045 ≈ −0.216; γ_± ≈ 0.61.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Using molality-based I in equations expecting molarity, or forgetting z₊z₋ factor for multivalent electrolytes.</p>
+        </div>
 
         <h3>B. Statistical thermodynamics</h3>
         <p>
@@ -294,6 +570,29 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> S = k ln W (Boltzmann) connects entropy to the number of microstates — statistical thermodynamics gives the molecular meaning behind every macroscopic thermodynamic quantity.</p>
         </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Canonical ensemble: fixed N, V, T; partition function <span class="math">Q = Σ gᵢ e^(−βεᵢ)</span>. Thermodynamic connections: <div class="math-block">A = −kT ln Q; U = −∂(ln Q)/∂β; S = k(ln Q + βU); P = kT(∂ln Q/∂V)_T</div> Factorisation: q = q_trans q_rot q_vib q_elec. Translational: q_trans = (2πmkT/h²)^(3/2) V. Rotor (linear): q_rot = 8π²IkT/(σh²). Vibrational: q_vib = e^(−hν/2kT)/(1 − e^(−hν/kT)). Equilibrium constant: K = (Q_products/Q_reactants)(1/V)^Δν e^(−ΔE₀/kT). Fermi–Dirac and Bose–Einstein distributions for low-T quantum gases.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Three ensembles (microcanonical, canonical, grand canonical) and their constraints.</li>
+            <li>Lagrange multipliers → Boltzmann distribution.</li>
+            <li>Molecular partition functions and Einstein/Debye heat capacity of solids.</li>
+            <li>K from partition functions; FD/BE applications (electrons in metals, He II).</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Derive F = −kT ln Q for canonical ensemble. Calculate q_trans and hence molar entropy of ideal monatomic gas (Sackur–Tetrode). (10 marks)<br>
+            <em>Answer outline:</em> A = −kT ln Q; F = A (canonical); differentiate; Sackur–Tetrode: S_m = R[ln(V(2πmkT/h²)^(3/2)/N_A) + 5/2]; substitute standard-state values.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Compare canonical and grand canonical ensembles: what is fixed in each? Write μ in terms of Ξ (grand partition function). (5 marks)<br>
+            <em>Answer sketch:</em> Canonical: N, V, T; grand canonical: μ, V, T (N fluctuates); Ξ = Σ_N e^(βμN) Q_N; ⟨N⟩ = kT(∂ln Ξ/∂μ)_T,V.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Forgetting symmetry number σ in rotational partition function (e.g., σ = 2 for homonuclear diatomic).</p>
+        </div>
 
         <h3>C. Non Equilibrium thermodynamics</h3>
         <p>
@@ -315,6 +614,29 @@
             <li>Coupled reactions in biology (e.g., ATP-driven processes) can have negative entropy production locally because the total system still increases entropy overall.</li>
           </ul>
           <p class="remember"><strong>Remember:</strong> Near equilibrium, flux = L × force (Onsager) — this linear framework unifies diffusion, conduction, and chemical reaction kinetics under one thermodynamic umbrella.</p>
+        </div>
+        <div class="exam-dive">
+          <div class="exam-label">Master's exam deep dive</div>
+          <h4>Core theory (exam-ready)</h4>
+          <p>Local entropy balance: <span class="math">dS/dt = −∇·J_s + σ</span> where σ ≥ 0 is entropy production. Near equilibrium, fluxes Jᵢ are linear functions of thermodynamic forces Xⱼ: <div class="math-block">Jᵢ = Σⱼ Lᵢⱼ Xⱼ</div> Examples: Fick's law J = −D∇c (force X = ∇(μ/T)); Fourier J_q = −κ∇T; Ohm J_e = σE. Onsager reciprocity Lᵢⱼ = Lⱼᵢ when forces and fluxes chosen canonically and microscopic reversibility holds. Coupled effects: Soret effect (thermal diffusion), Dufour effect. Stationary states: ∂(entropy)/∂t = 0 with continuous flows. Biological coupled reactions can have negative local entropy production if total system compensates.</p>
+          <h4>Must-score points</h4>
+          <ul>
+            <li>Entropy production σ ≥ 0; σ = 0 only at equilibrium.</li>
+            <li>Phenomenological equations and Onsager reciprocal relations.</li>
+            <li>Electrokinetic phenomena: electrophoresis, streaming potential.</li>
+            <li>Curie principle: no coupling between fluxes and forces of different tensorial character.</li>
+          </ul>
+          <div class="exam-q">
+            <strong>Typical question</strong>
+            Write entropy balance for heat conduction and diffusion occurring simultaneously. Define forces and fluxes, write coupled phenomenological equations, and state Onsager relations. (10 marks)<br>
+            <em>Answer outline:</em> σ = J_q·∇(1/T) − J₁·∇(μ₁/T) + …; linear J_q = L_qq X_q + L_q1 X_1; J_1 = L_1q X_q + L_11 X_1; X_q = ∇(1/T), X_1 = −∇(μ₁/T); L_q1 = L_1q.
+          </div>
+          <div class="exam-q">
+            <strong>Short / numerical or compare</strong>
+            Explain electroosmosis and derive relation between streaming potential and electrophoretic mobility (Helmholtz–Smoluchowski). (5 marks)<br>
+            <em>Answer sketch:</em> Liquid moves in charged capillary under applied field; reciprocal cross-effect; ζ-potential links mobility u = εζE/η and streaming current.
+          </div>
+          <p class="trap"><strong>Common trap:</strong> Assuming Onsager reciprocity always holds far from equilibrium — linear relations and Lᵢⱼ = Lⱼᵢ are valid only near equilibrium.</p>
         </div>
       </section>
 
