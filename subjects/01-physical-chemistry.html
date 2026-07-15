@@ -50,14 +50,96 @@
         <div class="unit-header">
           <h2>1. Mathematical Concept for Physical Chemistry</h2>
         </div>
-        <ol type="A">
-          <li>Basic rules of differentiation, integration and logarithm</li>
-          <li>Partial differentiation</li>
-          <li>Exact and inexact differentiation with their applications in thermodynamic properties</li>
-          <li>Addition and multiplication of Matrix</li>
-          <li>Permutation and Combination</li>
-          <li>Probability</li>
-        </ol>
+
+        <h3>A. Basic rules of differentiation, integration and logarithm</h3>
+        <p>Basic rules of differentiation, integration and logarithm</p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>The calculus toolkit for chemistry</h4>
+          <p>Differentiation tells you how fast something changes when you tweak one variable — like how pressure changes when you squeeze a gas. Integration does the reverse: it adds up tiny changes to get a total — like finding total work from a changing force.</p>
+          <p>Think of differentiation as reading the speedometer (instant rate) and integration as reading the odometer (total accumulated change). Logarithms compress huge ranges of numbers onto a manageable scale — essential for pH, equilibrium constants, and Boltzmann factors.</p>
+          <ul>
+            <li>Product, quotient, and chain rules let you differentiate complex chemical expressions (rate laws, partition functions).</li>
+            <li>Standard integrals (polynomials, exponentials, 1/x) appear constantly in kinetics and statistical mechanics.</li>
+            <li>ln and log convert multiplicative relationships into additive ones — e.g., ΔG° = −RT ln K.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Every major physical chemistry equation either involves a rate of change (derivative) or a sum over many contributions (integral) — master these three tools first.</p>
+        </div>
+
+        <h3>B. Partial differentiation</h3>
+        <p>Partial differentiation</p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Changing one thing at a time</h4>
+          <p>When a property depends on several variables (pressure, temperature, volume), a partial derivative measures how it changes when you adjust <em>one</em> variable while holding the others fixed.</p>
+          <p>Imagine adjusting the temperature of a gas while keeping volume constant — partial differentiation formalises exactly that "one knob at a time" experiment.</p>
+          <ul>
+            <li>Notation: ∂f/∂x means differentiate f with respect to x, treating all other variables as constants.</li>
+            <li>Total differentials (df = (∂f/∂x)dx + (∂f/∂y)dy) combine all partial contributions.</li>
+            <li>Maxwell relations in thermodynamics are built entirely from partial derivatives of state functions.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Partial derivatives are the language of thermodynamics — every Maxwell relation is a statement about holding certain variables constant.</p>
+        </div>
+
+        <h3>C. Exact and inexact differentials with their applications in thermodynamic properties</h3>
+        <p>Exact and inexact differentials with their applications in thermodynamic properties</p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Path-dependent vs path-independent changes</h4>
+          <p>An exact differential (like dU or dG) depends only on the start and end states — the path doesn't matter. An inexact differential (like δq or δw) depends on <em>how</em> you got there.</p>
+          <p>Climbing a mountain: elevation gain (exact) depends only on base and summit; distance walked (inexact) depends on whether you took the road or a shortcut.</p>
+          <ul>
+            <li>State functions (U, H, G, S) have exact differentials; path functions (q, w) do not.</li>
+            <li>Test for exactness: check whether ∂M/∂y = ∂N/∂x for a differential M dx + N dy.</li>
+            <li>Cycle integrals of exact differentials equal zero — this is why ΔU = 0 for a complete cycle.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> If a differential is exact, its variable is a state function; if inexact, it is a path function — this distinction underpins the First Law (dU = δq + δw).</p>
+        </div>
+
+        <h3>D. Addition and multiplication of Matrix</h3>
+        <p>Addition and multiplication of Matrix</p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Organising quantum information in grids</h4>
+          <p>Matrices are rectangular arrays of numbers that encode linear transformations. In quantum chemistry they represent operators, basis sets, and molecular orbital coefficients.</p>
+          <p>Matrix multiplication is like a factory assembly line: each output element combines inputs from a row and a column — order matters, so AB ≠ BA in general.</p>
+          <ul>
+            <li>Addition: add corresponding elements — used when combining basis functions or perturbation corrections.</li>
+            <li>Multiplication: row-by-column dot products — transforms one set of coordinates into another.</li>
+            <li>Determinants and eigenvalues (next-level use) tell you whether a matrix is invertible and what its special directions are.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Hückel theory and secular equations are solved by setting up and diagonalising a matrix — matrix multiplication is the engine behind MO calculations.</p>
+        </div>
+
+        <h3>E. Permutation and Combination</h3>
+        <p>Permutation and Combination</p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Counting arrangements of particles</h4>
+          <p>Permutations count ordered arrangements; combinations count unordered selections. Both answer "how many ways can N distinguishable objects be distributed among M states?"</p>
+          <p>Permutation is like assigning seats in a row (order matters); combination is like picking team members (order doesn't matter).</p>
+          <ul>
+            <li><sup>N</sup>P<sub>r</sub> = N!/(N−r)! — used when particles occupy distinct energy levels in order.</li>
+            <li><sup>N</sup>C<sub>r</sub> = N!/[r!(N−r)!] — used when selecting a subset of states regardless of order.</li>
+            <li>These counts feed directly into Boltzmann statistics and the calculation of thermodynamic probability W.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Stirling's approximation (ln N! ≈ N ln N − N) turns combinatorial counts into manageable thermodynamic expressions.</p>
+        </div>
+
+        <h3>F. Probability</h3>
+        <p>Probability</p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>From counting to predicting outcomes</h4>
+          <p>Probability assigns a number between 0 and 1 to how likely an event is. In physical chemistry it bridges microscopic randomness (individual molecular behaviour) with macroscopic averages (observable properties).</p>
+          <p>Rolling a fair die: each face has probability 1/6. Many molecules in many states behave like many dice rolls — the average becomes predictable even though each event is random.</p>
+          <ul>
+            <li>Basic rules: P(A or B), P(A and B), conditional probability P(A|B), and Bayes' theorem.</li>
+            <li>Probability density functions (e.g., |ψ|² in quantum mechanics) give the likelihood of finding a particle at a location.</li>
+            <li>Ensemble averages in statistical thermodynamics are weighted sums over probabilities of microstates.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> The most probable distribution (Boltzmann distribution) maximises W subject to constraints — probability is not optional in statistical thermodynamics, it is the foundation.</p>
+        </div>
       </section>
 
       <section class="syllabus-unit">
@@ -71,12 +153,36 @@
           of quantum mechanics, discussion of solutions of the Schrodinger equation to some model systems
           viz., particle in a box, the harmonic oscillator, the rigid rotor, the hydrogen atom.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Electrons don't orbit like planets — they occupy allowed states</h4>
+          <p>Quantum mechanics replaces the idea of definite trajectories with wavefunctions (ψ). The Schrödinger equation is the central equation: when you solve it for a system, you get allowed energies and the shapes of electron clouds.</p>
+          <p>Particle in a box: imagine a ball bouncing between two walls — only certain bounce "modes" (wavelengths) fit inside; each mode is an energy level. The hydrogen atom is the one system we can solve exactly, giving us orbital shapes (s, p, d) and the Rydberg formula for spectral lines.</p>
+          <ul>
+            <li>Postulates: every observable has an operator; measuring gives an eigenvalue; |ψ|² is the probability density.</li>
+            <li>Particle in a box: E<sub>n</sub> ∝ n² — quantisation arises from boundary conditions.</li>
+            <li>Harmonic oscillator models molecular vibrations; rigid rotor models rotation; hydrogen atom combines both plus radial motion.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Quantisation is not an assumption — it falls out of solving the Schrödinger equation with appropriate boundary conditions.</p>
+        </div>
 
         <h3>B. Approximate methods</h3>
         <p>
           The variation theorem, linear variation principle, perturbation theory (first order and
           non-degenerate). Applications of variation method and perturbation theory to the helium atom.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>When exact solutions fail, approximate wisely</h4>
+          <p>Only the hydrogen atom has an exact solution. For helium (two electrons) and all molecules, we need approximations. Two main strategies: guess a trial wavefunction and minimise its energy (variation method), or start from a known solution and add a small correction (perturbation theory).</p>
+          <p>Variation method: like guessing the shortest route on a map — if your guess is reasonable, the true shortest path can't be longer. Perturbation theory: like adjusting a recipe by a pinch — if the change is small, first-order correction is usually enough.</p>
+          <ul>
+            <li>Variation theorem: ⟨ψ<sub>trial</sub>|H|ψ<sub>trial</sub>⟩ ≥ E<sub>true</sub> — the trial energy is always an upper bound.</li>
+            <li>Linear variation: expand ψ as a sum of basis functions and optimise coefficients — this is the LCAO-MO method in disguise.</li>
+            <li>First-order perturbation: E<sub>1</sub> = ⟨ψ<sub>0</sub>|H'|ψ<sub>0</sub>⟩ — the energy shift equals the expectation value of the perturbation in the unperturbed state.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Helium atom calculations use both methods — variation for ground-state energy, perturbation for fine corrections like electron correlation.</p>
+        </div>
 
         <h3>C. Angular momentum</h3>
         <p>
@@ -84,6 +190,18 @@
           Eigen values of angular momentum, operator using ladder operators, addition of angular momenta,
           spin, anti-symmetry and Pauli's exclusion principle.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Electrons spin and orbit — and there's a rule about identical particles</h4>
+          <p>Angular momentum in quantum mechanics comes in two types: orbital (from motion around a nucleus, quantum number l) and spin (intrinsic, quantum number s). Both are quantised — only certain values are allowed.</p>
+          <p>Ladder operators move you up or down the "ladder" of m<sub>l</sub> values one rung at a time, like climbing discrete steps rather than a continuous ramp. Pauli's exclusion principle: no two electrons in an atom can share the same set of quantum numbers — this explains the periodic table structure.</p>
+          <ul>
+            <li>Orbital angular momentum: l = 0, 1, 2, … gives s, p, d, … orbitals; m<sub>l</sub> = −l to +l gives orientation.</li>
+            <li>Spin: s = ½ for electrons; m<sub>s</sub> = ±½ — spin is not classical rotation, it's an intrinsic property.</li>
+            <li>Addition of angular momenta (Clebsch-Gordan coefficients) tells you how to combine l and s into total j.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Fermions (electrons) require antisymmetric total wavefunctions — this forces paired spins in orbitals and explains Hund's rule.</p>
+        </div>
 
         <h3>D. Electronic structure of atoms</h3>
         <p>
@@ -92,6 +210,18 @@
           d<sup>n</sup> configurations, magnetic effects: spin-orbit coupling and Zeeman splitting,
           introduction to the methods of self-consistent field, the virial theorem.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>From electron configurations to spectral terms</h4>
+          <p>Once you know how electrons fill orbitals (configuration), the next question is: what energy levels (terms) does that configuration produce? Russell-Saunders coupling combines orbital and spin angular momenta into term symbols like <sup>3</sup>P, <sup>1</sup>D.</p>
+          <p>Think of a term symbol as a label for a group of closely related energy levels. Spin-orbit coupling splits these further (fine structure), and an external magnetic field splits them again (Zeeman effect) — like a folder of documents getting sorted into sub-folders.</p>
+          <ul>
+            <li>Term symbols: <sup>2S+1</sup>L<sub>J</sub> — multiplicity (2S+1), letter for L, and total J.</li>
+            <li>Slater-Condon parameters (F<sup>k</sup>, G<sup>k</sup>) quantify electron-electron repulsion in d and f orbitals.</li>
+            <li>SCF (self-consistent field): each electron moves in an average field of all others — the Hartree-Fock method.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Hund's rules predict the ground term: maximise multiplicity, then maximise L, then minimise J (for less-than-half-filled shells).</p>
+        </div>
 
         <h3>E. Molecular orbital theory</h3>
         <p>
@@ -99,6 +229,18 @@
           ethylene, butadiene, cyclopropenyl radical, cyclobutadiene etc, introduction to external Huckel
           theory.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Electrons spread over the whole molecule, not just between two atoms</h4>
+          <p>Molecular orbital (MO) theory treats electrons as belonging to the entire molecule, not localised in bonds. Atomic orbitals combine (LCAO) to form molecular orbitals — some lower in energy (bonding), some higher (antibonding).</p>
+          <p>Hückel theory simplifies π-systems (like in benzene or butadiene) by ignoring σ bonds and focusing on p orbitals. It's like studying traffic flow on a ring road — the connectivity pattern determines which "lanes" (MOs) are open.</p>
+          <ul>
+            <li>Bond order = (N<sub>bonding</sub> − N<sub>antibonding</sub>)/2 — predicts bond strength and stability.</li>
+            <li>4n + 2 π electrons → aromatic stability (Hückel rule); 4n → antiaromatic instability.</li>
+            <li>Extended Hückel theory (EHT) applies to both σ and π systems in larger molecules.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Cyclobutadiene (4 π e⁻) is antiaromatic and highly reactive; benzene (6 π e⁻) is aromatic and exceptionally stable — Hückel theory explains why.</p>
+        </div>
       </section>
 
       <section class="syllabus-unit">
@@ -116,6 +258,18 @@
           of activity and activity coefficients, ionic strength, application of phase rule to three component
           systems, second order phase transitions.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Energy, entropy, and why reactions happen (or don't)</h4>
+          <p>Classical thermodynamics describes macroscopic systems without needing atomic details. The four laws set boundaries: energy is conserved (First Law), entropy of the universe increases (Second Law), absolute zero is unreachable (Third Law).</p>
+          <p>Gibbs free energy (G) is the decision-maker for constant T and P: if ΔG &lt; 0, the process happens spontaneously. Chemical potential (μ) is the Gibbs energy per mole of a component — it tells you which way matter flows between phases.</p>
+          <ul>
+            <li>Partial molar quantities (Ḡ<sub>i</sub>, V̄<sub>i</sub>, H̄<sub>i</sub>) describe how one component contributes to a mixture's total property.</li>
+            <li>Fugacity is the "effective pressure" of a real gas — it replaces P in equilibrium expressions when non-ideality matters.</li>
+            <li>Activity (a) and activity coefficient (γ): a = γ × concentration; Debye-Hückel theory calculates γ for ions in solution.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> At equilibrium, ΔG = 0 and chemical potentials are equal across phases — activity and fugacity are the real-world corrections that make this work for non-ideal systems.</p>
+        </div>
 
         <h3>B. Statistical thermodynamics</h3>
         <p>
@@ -128,6 +282,18 @@
           of partition functions, Fermi-dirac statistics, distribution law and applications to metal,
           bose-einstein statistics-distribution law and application to helium.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>Connecting atoms to bulk properties through counting</h4>
+          <p>Statistical thermodynamics explains <em>why</em> thermodynamic laws work by counting how many ways energy can be distributed among molecules (microstates). The most probable distribution — Boltzmann distribution — dominates at equilibrium.</p>
+          <p>An ensemble is an imaginary collection of many copies of a system, each in a different microstate. Averaging over the ensemble gives macroscopic properties. The partition function Q sums over all accessible states and acts as a generating function for all thermodynamic quantities.</p>
+          <ul>
+            <li>Q = Σ g<sub>i</sub> exp(−ε<sub>i</sub>/kT) — from Q you get U, S, G, and K (equilibrium constant).</li>
+            <li>Factor Q into translational, rotational, vibrational, and electronic parts — each mode contributes separately.</li>
+            <li>Fermi-Dirac (electrons in metals) and Bose-Einstein (liquid helium) statistics apply when particles are indistinguishable and quantum effects dominate.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> S = k ln W (Boltzmann) connects entropy to the number of microstates — statistical thermodynamics gives the molecular meaning behind every macroscopic thermodynamic quantity.</p>
+        </div>
 
         <h3>C. Non Equilibrium thermodynamics</h3>
         <p>
@@ -138,6 +304,18 @@
           electrokinetic phenomena, diffusion, electric conduction, irreversible thermodynamics for biological
           systems, coupled reactions.
         </p>
+        <div class="noob-box">
+          <div class="noob-label">For beginners</div>
+          <h4>What happens when systems are not at equilibrium</h4>
+          <p>Classical thermodynamics deals with equilibrium — no net change. Non-equilibrium thermodynamics extends the framework to systems with flows: heat moving down a temperature gradient, ions diffusing, chemical reactions proceeding. Entropy is continuously produced in these irreversible processes.</p>
+          <p>Imagine a river: water flows downhill (driven by a force — gravity), and friction generates heat (entropy production). Phenomenological equations (like Fick's law for diffusion) relate fluxes to forces linearly near equilibrium.</p>
+          <ul>
+            <li>Entropy production σ ≥ 0 always — it is zero only at equilibrium; this is the local version of the Second Law.</li>
+            <li>Onsager's reciprocity relations: L<sub>ij</sub> = L<sub>ji</sub> — cross-effects (e.g., thermoelectric) are symmetric.</li>
+            <li>Coupled reactions in biology (e.g., ATP-driven processes) can have negative entropy production locally because the total system still increases entropy overall.</li>
+          </ul>
+          <p class="remember"><strong>Remember:</strong> Near equilibrium, flux = L × force (Onsager) — this linear framework unifies diffusion, conduction, and chemical reaction kinetics under one thermodynamic umbrella.</p>
+        </div>
       </section>
 
       <nav class="article-nav">
