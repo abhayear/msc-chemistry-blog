@@ -581,6 +581,65 @@ nav a:hover, nav a.active { color: var(--text-primary); }
   margin: 0.75rem 0;
 }
 
+/* Real-world connections */
+.real-world {
+  margin: 0 0 2.25rem;
+  padding: 1.25rem 1.4rem;
+  background: linear-gradient(135deg, rgba(52, 211, 153, 0.08) 0%, rgba(45, 212, 191, 0.05) 100%);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  border-radius: var(--radius);
+}
+
+.real-world > .rw-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #34d399;
+  margin-bottom: 0.55rem;
+}
+
+.real-world h4 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  margin: 0 0 0.55rem;
+  color: var(--text-primary);
+}
+
+.real-world .app-item {
+  margin: 0.85rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.real-world .app-item:first-of-type {
+  margin-top: 0.5rem;
+  padding-top: 0;
+  border-top: none;
+}
+
+.real-world .app-item h5 {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 0.35rem;
+  color: #34d399;
+}
+
+.real-world .app-item p {
+  margin: 0 0 0.4rem;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.real-world .app-item .label {
+  color: var(--teal);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
 .theorem-box {
   margin: 1.75rem 0;
   padding: 1.25rem 1.5rem;
