@@ -450,6 +450,64 @@ nav a:hover, nav a.active { color: var(--text-primary); }
 
 .callout.teal .callout-title { color: var(--teal); }
 
+/* Beginner ("noob") explainers under each syllabus topic */
+.noob-box {
+  margin: 1rem 0 1.75rem;
+  padding: 1.15rem 1.35rem;
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.1) 0%, rgba(99, 102, 241, 0.06) 100%);
+  border: 1px solid rgba(45, 212, 191, 0.28);
+  border-radius: var(--radius);
+}
+
+.noob-box .noob-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.5rem;
+}
+
+.noob-box h4 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+  color: var(--text-primary);
+}
+
+.noob-box p {
+  margin: 0 0 0.65rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.noob-box p:last-child { margin-bottom: 0; }
+
+.noob-box ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.noob-box li { margin-bottom: 0.35rem; }
+
+.noob-box .remember {
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.noob-box .remember strong { color: var(--teal); }
+
+.syllabus-unit > ol[type="A"] {
+  margin-bottom: 0.5rem;
+}
+
 .theorem-box {
   margin: 1.75rem 0;
   padding: 1.25rem 1.5rem;
