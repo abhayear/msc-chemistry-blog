@@ -508,6 +508,23 @@ nav a:hover, nav a.active { color: var(--text-primary); }
   margin-bottom: 0.5rem;
 }
 
+h3.named-rxn {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  margin: 1.75rem 0 0.5rem;
+  color: var(--teal);
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--border);
+}
+
+.noob-box.named-rxn-box {
+  margin-top: 0.5rem;
+}
+
+.noob-box.named-rxn-box .noob-label {
+  color: #5eead4;
+}
+
 /* Master's exam deep dives */
 .exam-dive {
   margin: 0 0 2rem;
