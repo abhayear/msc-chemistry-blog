@@ -46,14 +46,24 @@
         </div>
       </header>
 
+      <div class="how-to-read">
+        <h2>Start here</h2>
+        <p>Think of this subject as the maths and energy language of chemistry — rates, quantum rules, and heat — used in batteries, MRI, and materials.</p>
+        <ol>
+          <li><strong>For beginners</strong> — plain-language idea first</li>
+          <li><strong>Real world</strong> — where you meet this outside exams</li>
+          <li><strong>Syllabus scope</strong> — official topic list</li>
+          <li><strong>Exam deep dive</strong> — when you are ready for MSc answers</li>
+        </ol>
+      </div>
+
       <section class="syllabus-unit">
         <div class="unit-header">
           <h2>1. Mathematical Concept for Physical Chemistry</h2>
         </div>
 
         <h3>A. Basic rules of differentiation, integration and logarithm</h3>
-        <p>Basic rules of differentiation, integration and logarithm</p>
-        <div class="noob-box">
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>The calculus toolkit for chemistry</h4>
           <p>Differentiation tells you how fast something changes when you tweak one variable — like how pressure changes when you squeeze a gas. Integration does the reverse: it adds up tiny changes to get a total — like finding total work from a changing force.</p>
@@ -65,7 +75,30 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Every major physical chemistry equation either involves a rate of change (derivative) or a sum over many contributions (integral) — master these three tools first.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Pharmacokinetics and drug dosing</h5>
+            <p><span class="label">Why:</span> Blood concentration after a dose follows exponential decay and accumulation curves that are built from integrals of rate laws.</p>
+            <p><span class="label">How:</span> Clinicians integrate dC/dt = −kC to predict how long a drug stays active, and use ln(C/C₀) = −kt to set dosing intervals — the same calculus toolkit as chemical kinetics.</p>
+          </div>
+          <div class="app-item">
+            <h5>Climate and atmospheric chemistry models</h5>
+            <p><span class="label">Why:</span> Trace-gas concentrations and reaction rates span many orders of magnitude, so models rely on logarithmic scales and integrated rate equations.</p>
+            <p><span class="label">How:</span> Gaussian integrals normalise Boltzmann distributions in atmospheric simulations; ln K links equilibrium constants to temperature via the van't Hoff equation in global chemistry modules.</p>
+          </div>
+          <div class="app-item">
+            <h5>Semiconductor process control</h5>
+            <p><span class="label">Why:</span> Diffusion of dopants during chip fabrication is governed by Fick's law, whose solutions require integration of exponentials and error functions.</p>
+            <p><span class="label">How:</span> Engineers differentiate concentration profiles to find flux at interfaces and integrate over wafer depth to control impurity dose — directly applying the standard integrals taught in physical chemistry.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>Basic rules of differentiation, integration and logarithm</p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Master the standard rules: <span class="math">d(uv) = u dv + v du</span>, quotient and chain rules, and integration by parts <span class="math">∫u dv = uv − ∫v du</span>. Gaussian integrals <span class="math">∫₀^∞ e^(−ax²) dx = ½√(π/a)</span> and <span class="math">∫₀^∞ x² e^(−ax²) dx = ¼√(π/a³)</span> appear in partition functions and the harmonic oscillator. Logarithmic differentiation converts products into sums: <span class="math">d(ln f) = df/f</span>, essential for deriving van't Hoff and Clausius–Clapeyron equations. Know definite integrals of polynomials, exponentials, and <span class="math">1/x</span> (giving ln).</p>
@@ -88,10 +121,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Forgetting the Jacobian factor when changing variables in integrals (e.g., spherical vs Cartesian coordinates in partition-function derivations).</p>
         </div>
-
-        <h3>B. Partial differentiation</h3>
-        <p>Partial differentiation</p>
-        <div class="noob-box">
+<h3>B. Partial differentiation</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Changing one thing at a time</h4>
           <p>When a property depends on several variables (pressure, temperature, volume), a partial derivative measures how it changes when you adjust <em>one</em> variable while holding the others fixed.</p>
@@ -103,7 +134,30 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Partial derivatives are the language of thermodynamics — every Maxwell relation is a statement about holding certain variables constant.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Maxwell relations in cryogenic engineering</h5>
+            <p><span class="label">Why:</span> Liquefying helium or hydrogen requires knowing how entropy, volume, and temperature couple when pressure is changed at constant entropy.</p>
+            <p><span class="label">How:</span> Engineers use Maxwell relations such as (∂T/∂P)_S = −(∂V/∂S)_P — derived entirely from partial derivatives of Gibbs or Helmholtz free energy — to design efficient refrigeration cycles.</p>
+          </div>
+          <div class="app-item">
+            <h5>Partial molar properties in chemical plants</h5>
+            <p><span class="label">Why:</span> Mixture properties (volume, enthalpy, Gibbs energy) depend on composition, temperature, and pressure simultaneously.</p>
+            <p><span class="label">How:</span> Process simulators compute (∂G/∂nᵢ)_{T,P,nⱼ} to predict how adding one component shifts phase equilibrium — partial differentiation is the language of distillation and extraction design.</p>
+          </div>
+          <div class="app-item">
+            <h5>Materials stress–strain analysis</h5>
+            <p><span class="label">Why:</span> A solid's free energy depends on temperature, pressure, and strain; each variable is adjusted independently in experiments.</p>
+            <p><span class="label">How:</span> Thermoelastic coefficients like thermal expansion α = (1/V)(∂V/∂T)_P are partial derivatives that link mechanical and thermal behaviour in turbine alloys and composites.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>Partial differentiation</p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>For <span class="math">f(x,y,z)</span>, the partial derivative <span class="math">(∂f/∂x)_y</span> treats y, z as constants. The total differential is <div class="math-block">df = (∂f/∂x)_y dx + (∂f/∂y)_x dy + (∂f/∂z)_x,y dz</div> Mixed partials are equal if f is well-behaved (Schwarz theorem): <span class="math">∂²f/∂x∂y = ∂²f/∂y∂x</span>. In thermodynamics, natural variables define conjugate pairs: (T, S), (P, V), (μ, n). Maxwell relations follow from the equality of mixed second derivatives of U, H, G, or A.</p>
@@ -126,10 +180,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Confusing which variables are held constant when converting between (∂T/∂P)_S and (∂T/∂P)_H — always write the full differential first.</p>
         </div>
-
-        <h3>C. Exact and inexact differentials with their applications in thermodynamic properties</h3>
-        <p>Exact and inexact differentials with their applications in thermodynamic properties</p>
-        <div class="noob-box">
+<h3>C. Exact and inexact differentials with their applications in thermodynamic properties</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Path-dependent vs path-independent changes</h4>
           <p>An exact differential (like dU or dG) depends only on the start and end states — the path doesn't matter. An inexact differential (like δq or δw) depends on <em>how</em> you got there.</p>
@@ -141,7 +193,30 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> If a differential is exact, its variable is a state function; if inexact, it is a path function — this distinction underpins the First Law (dU = δq + δw).</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Power-plant and engine efficiency</h5>
+            <p><span class="label">Why:</span> Heat and work are path functions (δq, δw), but internal energy change ΔU is a state function — the exact/inexact distinction determines how much useful work a cycle delivers.</p>
+            <p><span class="label">How:</span> Carnot and Rankine cycle analyses integrate δw around closed loops on PV diagrams; because dU is exact, ∮dU = 0, but net heat ∮δq equals the area enclosed — setting the thermodynamic limit on turbine efficiency.</p>
+          </div>
+          <div class="app-item">
+            <h5>Rechargeable battery operation</h5>
+            <p><span class="label">Why:</span> Charging and discharging follow different electrochemical paths, so heat dissipated (δq) differs even when the battery returns to the same state of charge.</p>
+            <p><span class="label">How:</span> dG is exact and sets the open-circuit voltage, but the actual energy lost as heat depends on the irreversible path (internal resistance, overpotential) — exactly the state-function vs path-function split from thermodynamics.</p>
+          </div>
+          <div class="app-item">
+            <h5>Calorimetry in food and pharma labs</h5>
+            <p><span class="label">Why:</span> Measured heat depends on how fast a reaction is run, but enthalpy change ΔH does not.</p>
+            <p><span class="label">How:</span> Differential scanning calorimetry uses a reversible heating path to measure ΔH (exact), while the instrument records δq along the actual scan — technicians must distinguish path-dependent heat flow from the state-function enthalpy change.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>Exact and inexact differentials with their applications in thermodynamic properties</p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>A differential <span class="math">M dx + N dy</span> is exact iff <span class="math">(∂M/∂y)_x = (∂N/∂x)_y</span>, then ∃f with df = M dx + N dy. State functions (U, H, G, S) have exact differentials; heat δq and work δw are inexact. The First Law: <div class="math-block">dU = δq + δw</div> For a reversible process at constant T: δw = −P dV, δq = T dS. Cyclic integrals: ∮dU = 0 but ∮δq ≠ 0 in general (equals −w for a cycle). Entropy dS is exact for reversible paths; for irreversible processes use Clausius inequality dS ≥ δq_rev/T.</p>
@@ -164,10 +239,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Writing dS = δq/T for irreversible processes — must use reversible path or inequality dS ≥ δq/T.</p>
         </div>
-
-        <h3>D. Addition and multiplication of Matrix</h3>
-        <p>Addition and multiplication of Matrix</p>
-        <div class="noob-box">
+<h3>D. Addition and multiplication of Matrix</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Organising quantum information in grids</h4>
           <p>Matrices are rectangular arrays of numbers that encode linear transformations. In quantum chemistry they represent operators, basis sets, and molecular orbital coefficients.</p>
@@ -179,7 +252,30 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Hückel theory and secular equations are solved by setting up and diagonalising a matrix — matrix multiplication is the engine behind MO calculations.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Computational drug discovery (DFT and HF)</h5>
+            <p><span class="label">Why:</span> Molecular energies and orbitals are obtained by diagonalising the Fock matrix H in a basis set.</p>
+            <p><span class="label">How:</span> Quantum chemistry packages build H by matrix multiplication of overlap and integral matrices, then solve det(H − ES) = 0 for eigenvalues (orbital energies) and eigenvectors (MO coefficients) — the same secular equation as Hückel theory, scaled up.</p>
+          </div>
+          <div class="app-item">
+            <h5>MRI image reconstruction</h5>
+            <p><span class="label">Why:</span> Raw MRI signals are encoded as complex numbers in a matrix (k-space) that must be transformed to a spatial image.</p>
+            <p><span class="label">How:</span> The inverse Fourier transform is implemented as matrix multiplication on discretised data; each pixel intensity is a linear combination of k-space samples — matrix algebra turns NMR free-induction signals into diagnostic images.</p>
+          </div>
+          <div class="app-item">
+            <h5>Semiconductor band-structure calculations</h5>
+            <p><span class="label">Why:</span> Electron energies in crystals depend on the periodic potential and are found by diagonalising Hamiltonian matrices in a plane-wave or tight-binding basis.</p>
+            <p><span class="label">How:</span> Solid-state physicists set up H matrices for Bloch states, solve for eigenvalues to get conduction and valence bands, and use eigenvectors to predict whether a material is a conductor, semiconductor, or insulator.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>Addition and multiplication of Matrix</p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Matrices add element-wise; product AB exists only if columns of A = rows of B, with <span class="math">(AB)_{ij} = Σ_k A_{ik}B_{kj}</span>. Generally AB ≠ BA. In quantum chemistry, operators are matrices in a chosen basis; <span class="math">Hψ = Eψ</span> becomes a secular equation <span class="math">(H − ES)c = 0</span>, solvable when det(H − ES) = 0. Eigenvalues E give orbital energies; eigenvectors c are MO coefficients. For symmetric H, eigenvectors are orthogonal. Determinant |A| ≠ 0 iff A is invertible.</p>
@@ -202,10 +298,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Multiplying matrices in wrong order when applying operators (e.g., ⟨ψ|H|ψ⟩ requires consistent bra-ket dimensions).</p>
         </div>
-
-        <h3>E. Permutation and Combination</h3>
-        <p>Permutation and Combination</p>
-        <div class="noob-box">
+<h3>E. Permutation and Combination</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Counting arrangements of particles</h4>
           <p>Permutations count ordered arrangements; combinations count unordered selections. Both answer "how many ways can N distinguishable objects be distributed among M states?"</p>
@@ -217,7 +311,30 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Stirling's approximation (ln N! ≈ N ln N − N) turns combinatorial counts into manageable thermodynamic expressions.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Polymer chain statistics</h5>
+            <p><span class="label">Why:</span> The number of ways a long polymer can adopt different conformations determines its entropy and elasticity.</p>
+            <p><span class="label">How:</span> Random-walk models count arrangements of N monomer units (combinations of orientations); Stirling's approximation converts factorial counts into free energy, explaining why rubber bands heat up when stretched — entropy loss from fewer conformations.</p>
+          </div>
+          <div class="app-item">
+            <h5>Enzyme and catalyst active-site occupancy</h5>
+            <p><span class="label">Why:</span> Distributing N substrate molecules among g binding sites on a catalyst surface sets the thermodynamic probability W.</p>
+            <p><span class="label">How:</span> Multinomial counting gives W for occupancy patterns; maximising ln W under energy constraints yields Langmuir and Michaelis–Menten adsorption isotherms used to design industrial reactors.</p>
+          </div>
+          <div class="app-item">
+            <h5>DNA sequence entropy in bioinformatics</h5>
+            <p><span class="label">Why:</span> The number of possible nucleotide arrangements in a genome segment grows factorially with length.</p>
+            <p><span class="label">How:</span> Combinatorial counts (how many ways to arrange A, T, G, C) feed into information-theoretic entropy S = k ln W, used to assess genetic diversity and compress genomic data.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>Permutation and Combination</p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Permutations <span class="math">^N P_r = N!/(N−r)!</span> count ordered arrangements; combinations <span class="math">^N C_r = N!/[r!(N−r)!]</span> count unordered selections. In statistical mechanics, distributing N distinguishable particles among g degenerate levels gives <span class="math">W = g^N</span> (Boltzmann) or more generally multinomial counts. Stirling's approximation <div class="math-block">ln N! ≈ N ln N − N + ½ ln(2πN)</div> converts factorials to continuous functions for maximising W subject to constraints Σnᵢ = N and Σnᵢεᵢ = U via Lagrange multipliers — yielding the Boltzmann distribution.</p>
@@ -240,10 +357,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Using distinguishable-particle formula (N!) for indistinguishable Fermions or Bosons — must apply correct quantum statistics.</p>
         </div>
-
-        <h3>F. Probability</h3>
-        <p>Probability</p>
-        <div class="noob-box">
+<h3>F. Probability</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>From counting to predicting outcomes</h4>
           <p>Probability assigns a number between 0 and 1 to how likely an event is. In physical chemistry it bridges microscopic randomness (individual molecular behaviour) with macroscopic averages (observable properties).</p>
@@ -255,7 +370,30 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> The most probable distribution (Boltzmann distribution) maximises W subject to constraints — probability is not optional in statistical thermodynamics, it is the foundation.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Radiation dosimetry and nuclear medicine</h5>
+            <p><span class="label">Why:</span> Radioactive decay is a random process; each nucleus has a probability λ dt of decaying in a short interval.</p>
+            <p><span class="label">How:</span> Exponential decay law P(survive) = e^(−λt) sets PET and radiotherapy dose schedules; ensemble averages over many nuclei give predictable activity curves used in cancer treatment planning.</p>
+          </div>
+          <div class="app-item">
+            <h5>Gas sensors and kinetic theory</h5>
+            <p><span class="label">Why:</span> Individual molecules collide randomly, but the average speed and energy distribution are predictable from Boltzmann probabilities.</p>
+            <p><span class="label">How:</span> Semiconductor gas sensors detect analytes by measuring conductance changes driven by the fraction of molecules with energy above an activation barrier — P(E) = e^(−E/kT)/Q from canonical ensemble statistics.</p>
+          </div>
+          <div class="app-item">
+            <h5>Quantum computing measurement</h5>
+            <p><span class="label">Why:</span> A qubit exists in a superposition until measured; |ψ|² gives the probability of each outcome.</p>
+            <p><span class="label">How:</span> Repeated measurements on identically prepared qubits yield outcome frequencies matching |⟨φ|ψ⟩|² — the Born rule from quantum postulates, now tested on superconducting and trapped-ion hardware.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>Probability</p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Probability axioms: 0 ≤ P ≤ 1, ΣP = 1. Conditional probability <span class="math">P(A|B) = P(A∩B)/P(B)</span>. In QM, <span class="math">P(x) = |ψ(x)|²</span> normalised over all space. Ensemble average ⟨A⟩ = Σᵢ Pᵢ Aᵢ; for continuous distributions ⟨A⟩ = ∫ρ(a)a da. Boltzmann probability <span class="math">Pᵢ = e^(−εᵢ/kT)/Q</span> maximises entropy at fixed U. Standard deviation σ = √(⟨A²⟩ − ⟨A⟩²) quantifies fluctuations; for ideal gas energy, relative fluctuation ∝ N^(−1/2).</p>
@@ -278,7 +416,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Confusing probability density with probability — must multiply |ψ|² by dx and integrate over a region.</p>
         </div>
-      </section>
+</section>
 
       <section class="syllabus-unit">
         <div class="unit-header">
@@ -286,12 +424,7 @@
         </div>
 
         <h3>A. Exact quantum mechanical results</h3>
-        <p>
-          Introduction to exact quantum mechanical results: The Schrodinger equation and the postulates
-          of quantum mechanics, discussion of solutions of the Schrodinger equation to some model systems
-          viz., particle in a box, the harmonic oscillator, the rigid rotor, the hydrogen atom.
-        </p>
-        <div class="noob-box">
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Electrons don't orbit like planets — they occupy allowed states</h4>
           <p>Quantum mechanics replaces the idea of definite trajectories with wavefunctions (ψ). The Schrödinger equation is the central equation: when you solve it for a system, you get allowed energies and the shapes of electron clouds.</p>
@@ -303,7 +436,34 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Quantisation is not an assumption — it falls out of solving the Schrödinger equation with appropriate boundary conditions.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Lasers and molecular spectroscopy</h5>
+            <p><span class="label">Why:</span> Light emission occurs only between quantised energy levels whose spacing is set by the Schrödinger equation.</p>
+            <p><span class="label">How:</span> CO₂ and diode lasers rely on vibrational (harmonic oscillator) and electronic (hydrogen-atom-like) level spacings; spectroscopists assign IR and UV peaks using E_v = (v + ½)hν and the Rydberg formula for atomic lines.</p>
+          </div>
+          <div class="app-item">
+            <h5>MRI and hydrogen imaging</h5>
+            <p><span class="label">Why:</span> Protons in water behave as spin-½ particles in a magnetic field with quantised energy levels split by the Zeeman effect.</p>
+            <p><span class="label">How:</span> The hydrogen-atom quantum numbers (n, l, m) and spin govern resonance frequency; RF pulses excite transitions between these levels and the relaxation back gives tissue contrast in medical scanners.</p>
+          </div>
+          <div class="app-item">
+            <h5>Quantum dots and nanomaterials</h5>
+            <p><span class="label">Why:</span> Confining electrons in tiny semiconductor boxes quantises their energy levels, tuning optical properties by size.</p>
+            <p><span class="label">How:</span> The particle-in-a-box result E_n ∝ n²/L² explains why smaller CdSe quantum dots emit bluer light — boundary conditions on the nanoscale set the colour of QLED displays and biological imaging probes.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          Introduction to exact quantum mechanical results: The Schrodinger equation and the postulates
+          of quantum mechanics, discussion of solutions of the Schrodinger equation to some model systems
+          viz., particle in a box, the harmonic oscillator, the rigid rotor, the hydrogen atom.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Time-independent SE: <span class="math">Ĥψ = Eψ</span>. Postulates: observables → Hermitian operators; measurement → eigenvalues; state → |ψ|². Particle in 1D box (0 to L): <div class="math-block">E_n = n²h²/(8mL²), ψ_n = √(2/L) sin(nπx/L), n = 1,2,3,…</div> Harmonic oscillator: E_v = (v + ½)hν; zero-point energy ½hν. Rigid rotor: E_J = J(J+1)ℏ²/(2I), J = 0,1,2,… Hydrogen atom: E_n = −13.6 eV/n²; quantum numbers n, l, m; radial + angular parts yield s, p, d orbitals.</p>
@@ -326,13 +486,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Using n = 0 for box or rotor — boundary conditions forbid n = 0 for infinite well; J = 0 is allowed for rotor.</p>
         </div>
-
-        <h3>B. Approximate methods</h3>
-        <p>
-          The variation theorem, linear variation principle, perturbation theory (first order and
-          non-degenerate). Applications of variation method and perturbation theory to the helium atom.
-        </p>
-        <div class="noob-box">
+<h3>B. Approximate methods</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>When exact solutions fail, approximate wisely</h4>
           <p>Only the hydrogen atom has an exact solution. For helium (two electrons) and all molecules, we need approximations. Two main strategies: guess a trial wavefunction and minimise its energy (variation method), or start from a known solution and add a small correction (perturbation theory).</p>
@@ -344,7 +499,33 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Helium atom calculations use both methods — variation for ground-state energy, perturbation for fine corrections like electron correlation.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Computational chemistry software (Gaussian, ORCA)</h5>
+            <p><span class="label">Why:</span> Almost no molecule beyond H and He₂⁺ has an exact wavefunction; industry relies on variational and perturbative methods.</p>
+            <p><span class="label">How:</span> Hartree–Fock is a linear variation method; MP2 and coupled-cluster add perturbative electron-correlation corrections — the same variation and perturbation theory from the syllabus, scaled to drug-binding and materials-screening workflows.</p>
+          </div>
+          <div class="app-item">
+            <h5>Stark effect in electro-optic modulators</h5>
+            <p><span class="label">Why:</span> An applied electric field shifts quantised energy levels of materials, changing refractive index and absorption.</p>
+            <p><span class="label">How:</span> First-order perturbation E^(1) = ⟨ψ₀|eEz|ψ₀⟩ calculates the energy shift of a quantum well under bias, enabling lithium-niobate and semiconductor modulators in fibre-optic communications.</p>
+          </div>
+          <div class="app-item">
+            <h5>Helium fusion and stellar nucleosynthesis</h5>
+            <p><span class="label">Why:</span> Helium is the simplest multi-electron atom; accurate energy calculations require both variation and perturbation.</p>
+            <p><span class="label">How:</span> Astrophysicists use variational trial wavefunctions with effective nuclear charge Z_eff to estimate helium ionisation energies that enter stellar opacity tables and nucleosynthesis models.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          The variation theorem, linear variation principle, perturbation theory (first order and
+          non-degenerate). Applications of variation method and perturbation theory to the helium atom.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Variation theorem: for any normalised trial ψ, <span class="math">E_trial = ⟨ψ|Ĥ|ψ⟩ ≥ E₀</span>. Linear variation: ψ = Σ cᵢφᵢ; minimise secular determinant. First-order non-degenerate perturbation: <div class="math-block">E_n^(1) = ⟨ψ_n⁰|Ĥ'|ψ_n⁰⟩, ψ_n^(1) = Σ_{k≠n} ⟨ψ_k⁰|Ĥ'|ψ_n⁰⟩/(E_n⁰ − E_k⁰) · ψ_k⁰</div> For helium: unperturbed H = H₁ + H₂; perturbation Ĥ' = e²/(4πε₀r₁₂). First-order energy shift involves 1/r₁₂ expectation over product H-atom orbitals (Z = 2). Variation with trial ψ(1,2) = (Z³/π) exp(−Z(r₁+r₂)) gives E ≈ −77.5 eV (Z_eff ≈ 27/16).</p>
@@ -367,14 +548,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Applying non-degenerate perturbation when levels are degenerate — must diagonalise Ĥ' in degenerate subspace first.</p>
         </div>
-
-        <h3>C. Angular momentum</h3>
-        <p>
-          Ordinary angular momentum, generalized angular momentum, Eigen functions for angular momentum,
-          Eigen values of angular momentum, operator using ladder operators, addition of angular momenta,
-          spin, anti-symmetry and Pauli's exclusion principle.
-        </p>
-        <div class="noob-box">
+<h3>C. Angular momentum</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Electrons spin and orbit — and there's a rule about identical particles</h4>
           <p>Angular momentum in quantum mechanics comes in two types: orbital (from motion around a nucleus, quantum number l) and spin (intrinsic, quantum number s). Both are quantised — only certain values are allowed.</p>
@@ -386,7 +561,34 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Fermions (electrons) require antisymmetric total wavefunctions — this forces paired spins in orbitals and explains Hund's rule.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>NMR spectroscopy in organic chemistry labs</h5>
+            <p><span class="label">Why:</span> Nuclear spin I and its coupling to orbital angular momentum determine splitting patterns in spectra.</p>
+            <p><span class="label">How:</span> Ladder operators and Clebsch–Gordan coupling predict multiplet structure (doublets, triplets); chemists use these patterns to identify molecular connectivity in pharmaceuticals and natural products.</p>
+          </div>
+          <div class="app-item">
+            <h5>Electron spin resonance (ESR) in materials science</h5>
+            <p><span class="label">Why:</span> Unpaired electrons have s = ½ and respond to magnetic fields with quantised m_s = ±½ transitions.</p>
+            <p><span class="label">How:</span> ESR detects free radicals in polymers and catalysts by measuring the energy gap gμ_BB between spin states — direct application of spin angular momentum quantisation and the Pauli exclusion principle.</p>
+          </div>
+          <div class="app-item">
+            <h5>Quantum computing with spin qubits</h5>
+            <p><span class="label">Why:</span> Electron or nuclear spin provides a two-level system (m_s = ±½) for storing quantum information.</p>
+            <p><span class="label">How:</span> Silicon spin qubits manipulate superpositions of |↑⟩ and |↓⟩ using microwave pulses tuned to the Zeeman splitting; antisymmetry requirements (Pauli principle) govern how two-qubit gates are engineered.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          Ordinary angular momentum, generalized angular momentum, Eigen functions for angular momentum,
+          Eigen values of angular momentum, operator using ladder operators, addition of angular momenta,
+          spin, anti-symmetry and Pauli's exclusion principle.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Orbital angular momentum: <span class="math">Ĵ²|l,m⟩ = l(l+1)ℏ²|l,m⟩</span>, <span class="math">Ĵ_z|l,m⟩ = mℏ|l,m⟩</span>; l = 0,1,2,…; m = −l,…,+l. Ladder operators <span class="math">Ĵ_±|l,m⟩ = ℏ√[l(l+1)−m(m±1)]|l,m±1⟩</span>. Spin: s = ½, m_s = ±½. Total j from coupling <span class="math">|j,m_j⟩</span> via Clebsch–Gordan; |l − s| ≤ j ≤ l + s. Pauli principle: antisymmetric total ψ for fermions → symmetric spin requires antisymmetric spatial part and vice versa. Slater determinants enforce antisymmetry.</p>
@@ -409,15 +611,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Treating spin as literal classical rotation — s is intrinsic; |m_s| = ½ always for electrons.</p>
         </div>
-
-        <h3>D. Electronic structure of atoms</h3>
-        <p>
-          Electronic configuration, Russell-Saunders terms and coupling schemes, Slater-Condon parameters,
-          term separation energies of the p<sup>n</sup> configuration, term separation energies for the
-          d<sup>n</sup> configurations, magnetic effects: spin-orbit coupling and Zeeman splitting,
-          introduction to the methods of self-consistent field, the virial theorem.
-        </p>
-        <div class="noob-box">
+<h3>D. Electronic structure of atoms</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>From electron configurations to spectral terms</h4>
           <p>Once you know how electrons fill orbitals (configuration), the next question is: what energy levels (terms) does that configuration produce? Russell-Saunders coupling combines orbital and spin angular momenta into term symbols like <sup>3</sup>P, <sup>1</sup>D.</p>
@@ -429,7 +624,35 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Hund's rules predict the ground term: maximise multiplicity, then maximise L, then minimise J (for less-than-half-filled shells).</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>X-ray photoelectron spectroscopy (XPS)</h5>
+            <p><span class="label">Why:</span> Core-level binding energies and fine structure depend on term symbols and electron–electron repulsion (Slater–Condon parameters).</p>
+            <p><span class="label">How:</span> Surface scientists assign XPS peaks using configurations like d^n and their <sup>2S+1</sup>L_J terms; splitting patterns reveal oxidation states of catalysts and battery electrode materials.</p>
+          </div>
+          <div class="app-item">
+            <h5>Astrophysical spectroscopy</h5>
+            <p><span class="label">Why:</span> Starlight contains emission and absorption lines from atoms whose energies are labelled by term symbols.</p>
+            <p><span class="label">How:</span> Astronomers identify iron, titanium, and rare-earth lines in stellar atmospheres using Hund's rules to predict ground terms and Landé g-factors for Zeeman splitting in magnetic stars.</p>
+          </div>
+          <div class="app-item">
+            <h5>Magnetic materials and data storage</h5>
+            <p><span class="label">Why:</span> Transition-metal ions in solids (d^n configurations) have unpaired spins whose coupling sets magnetic moment and anisotropy.</p>
+            <p><span class="label">How:</span> Russell–Saunders coupling and spin–orbit splitting determine whether a rare-earth dopant acts as a paramagnetic centre or contributes to permanent magnetism in hard drives and MRI contrast agents.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          Electronic configuration, Russell-Saunders terms and coupling schemes, Slater-Condon parameters,
+          term separation energies of the p<sup>n</sup> configuration, term separation energies for the
+          d<sup>n</sup> configurations, magnetic effects: spin-orbit coupling and Zeeman splitting,
+          introduction to the methods of self-consistent field, the virial theorem.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Russell–Saunders (LS) coupling: L = Σ lᵢ (vector sum), S = Σ sᵢ; term symbol <sup>2S+1</sup>L<sub>J</sub>. Hund's rules: (1) max S, (2) max L, (3) min J if shell &lt; half-filled, max J if &gt; half-filled. For d²: possible terms <sup>3</sup>F, <sup>3</sup>P, <sup>1</sup>G, <sup>1</sup>D, <sup>1</sup>S; ground <sup>3</sup>F. Slater–Condon: E = Σᵢ hᵢ + ½Σᵢⱼ(ij|ij) with Coulomb J and exchange K integrals. Spin-orbit: splits term into J levels. Zeeman: ΔE = m_j g_J μ_B B. Virial theorem: ⟨T⟩ = −½⟨V⟩ for Coulombic systems. Hartree–Fock SCF: iterate until Fock operator self-consistent.</p>
@@ -452,14 +675,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Applying Hund's third rule with wrong sign for less-than-half-filled vs greater-than-half-filled subshells.</p>
         </div>
-
-        <h3>E. Molecular orbital theory</h3>
-        <p>
-          Huckel theory of conjugated systems, bond order and charge density calculations, applications to
-          ethylene, butadiene, cyclopropenyl radical, cyclobutadiene etc, introduction to external Huckel
-          theory.
-        </p>
-        <div class="noob-box">
+<h3>E. Molecular orbital theory</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Electrons spread over the whole molecule, not just between two atoms</h4>
           <p>Molecular orbital (MO) theory treats electrons as belonging to the entire molecule, not localised in bonds. Atomic orbitals combine (LCAO) to form molecular orbitals — some lower in energy (bonding), some higher (antibonding).</p>
@@ -471,7 +688,34 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Cyclobutadiene (4 π e⁻) is antiaromatic and highly reactive; benzene (6 π e⁻) is aromatic and exceptionally stable — Hückel theory explains why.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Organic photovoltaics and conjugated polymers</h5>
+            <p><span class="label">Why:</span> Solar-cell efficiency depends on π-MO energies, band gaps, and charge delocalisation in conjugated chains.</p>
+            <p><span class="label">How:</span> Hückel theory predicts HOMO–LUMO gaps in polyacetylene and P3HT derivatives; bond-order calculations guide chemists toward polymers with optimal light absorption and charge transport.</p>
+          </div>
+          <div class="app-item">
+            <h5>Pharmaceutical aromaticity and drug stability</h5>
+            <p><span class="label">Why:</span> Aromatic rings in drugs (benzene, indole, purine) owe their stability to 4n + 2 π-electron delocalisation.</p>
+            <p><span class="label">How:</span> Medicinal chemists use Hückel bond-order and charge-density predictions to place substituents on heterocycles, tuning metabolic stability and receptor binding of molecules like imatinib and caffeine analogues.</p>
+          </div>
+          <div class="app-item">
+            <h5>OLED display technology</h5>
+            <p><span class="label">Why:</span> Light emission in organic LEDs involves π–π* transitions between conjugated MOs.</p>
+            <p><span class="label">How:</span> Extended Hückel calculations on anthracene and triphenylamine emitters predict emission colour and carrier mobility; aromatic stabilisation (6 π electrons) keeps the organic layer chemically robust under electrical stress.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          Huckel theory of conjugated systems, bond order and charge density calculations, applications to
+          ethylene, butadiene, cyclopropenyl radical, cyclobutadiene etc, introduction to external Huckel
+          theory.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Hückel approximation: π electrons only; overlap only between adjacent atoms; secular determinant for cyclic or linear conjugated systems. Energy solutions E_m = α + 2β cos(mπ/N) for linear N-atom chain. Bond order <span class="math">BO = (N_bonding − N_antibonding)/2</span>; charge density q_r = 1 − Σ_occupied |c_{rμ}|². 4n + 2 rule: closed-shell aromaticity when all bonding MOs doubly occupied. Cyclopropenyl cation (2 π): aromatic; cyclobutadiene (4 π): antiaromatic Jahn–Teller distortion; butadiene: 4 MOs, delocalisation lowers energy vs two ethylenes.</p>
@@ -494,7 +738,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Counting σ electrons toward 4n + 2 — only π electrons in cyclic conjugated p system count.</p>
         </div>
-      </section>
+</section>
 
       <section class="syllabus-unit">
         <div class="unit-header">
@@ -502,16 +746,7 @@
         </div>
 
         <h3>A. Classical thermodynamics</h3>
-        <p>
-          Brief resume of concepts of laws of thermodynamics, free energy, chemical potential and entropies,
-          partial molar free energy, partial molar volume and partial molar heat content and their
-          significances, determinations of these quantities, concept of fugacity and determination of
-          fugacity. Non-ideal systems: Excess functions for non-ideal solutions, activity, activity
-          coefficient, Debye-Huckel theory for activity coefficient of electrolytic solutions, determinations
-          of activity and activity coefficients, ionic strength, application of phase rule to three component
-          systems, second order phase transitions.
-        </p>
-        <div class="noob-box">
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Energy, entropy, and why reactions happen (or don't)</h4>
           <p>Classical thermodynamics describes macroscopic systems without needing atomic details. The four laws set boundaries: energy is conserved (First Law), entropy of the universe increases (Second Law), absolute zero is unreachable (Third Law).</p>
@@ -523,7 +758,38 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> At equilibrium, ΔG = 0 and chemical potentials are equal across phases — activity and fugacity are the real-world corrections that make this work for non-ideal systems.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Lithium-ion battery electrolytes</h5>
+            <p><span class="label">Why:</span> Salt concentration and ionic strength affect activity coefficients of Li⁺ and PF₆⁻ in non-ideal electrolyte solutions.</p>
+            <p><span class="label">How:</span> Debye–Hückel theory estimates γ_± from ionic strength I, correcting Nernst potentials and predicting when concentrated electrolytes deviate from ideal behaviour — critical for battery lifetime and safety.</p>
+          </div>
+          <div class="app-item">
+            <h5>Chemical process design (distillation, extraction)</h5>
+            <p><span class="label">Why:</span> Separating mixtures requires knowing partial molar Gibbs energies and activity coefficients at operating conditions.</p>
+            <p><span class="label">How:</span> Chemical engineers use μᵢ = μᵢ° + RT ln aᵢ and the Gibbs–Duhem relation to model vapour–liquid equilibria in refineries; fugacity replaces pressure for real gases in high-pressure reactors.</p>
+          </div>
+          <div class="app-item">
+            <h5>Phase diagrams for alloy and ceramic manufacture</h5>
+            <p><span class="label">Why:</span> The phase rule F = C − P + 2 predicts how many intensive variables can be changed independently in multi-component systems.</p>
+            <p><span class="label">How:</span> Metallurgists map three-component phase diagrams (e.g., Fe–C–Si) to choose annealing temperatures; second-order transitions like the λ-point of He guide cryostat design for superfluid applications.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          Brief resume of concepts of laws of thermodynamics, free energy, chemical potential and entropies,
+          partial molar free energy, partial molar volume and partial molar heat content and their
+          significances, determinations of these quantities, concept of fugacity and determination of
+          fugacity. Non-ideal systems: Excess functions for non-ideal solutions, activity, activity
+          coefficient, Debye-Huckel theory for activity coefficient of electrolytic solutions, determinations
+          of activity and activity coefficients, ionic strength, application of phase rule to three component
+          systems, second order phase transitions.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Gibbs–Duhem: <span class="math">Σ xᵢ dμᵢ = 0</span> at constant T, P. Partial molar properties: <span class="math">Ḡᵢ = (∂G/∂nᵢ)_{T,P,nⱼ}</span>; integration gives total G = Σ nᵢḠᵢ. Chemical potential μᵢ = μᵢ° + RT ln aᵢ; for ideal gas f = P, for real gas f = γP. Debye–Hückel: <div class="math-block">log γ_± = −A|z₊z₋|√I/(1 + Bâ√I)</div> where I = ½Σcᵢzᵢ² is ionic strength. Excess functions G<sup>E</sup>, H<sup>E</sup>, S<sup>E</sup> quantify non-ideality. Phase rule F = C − P + 2; second-order transitions: ΔS and ΔV continuous but C_P discontinuous (λ-point of He).</p>
@@ -546,19 +812,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Using molality-based I in equations expecting molarity, or forgetting z₊z₋ factor for multivalent electrolytes.</p>
         </div>
-
-        <h3>B. Statistical thermodynamics</h3>
-        <p>
-          Concept of distribution, thermodynamic probability and most probable distribution, Ensemble
-          averaging, postulates of ensemble averaging, canonical, grand canonical and micro canonical
-          ensembles, corresponding distribution laws (Using Lagrange's method of undetermined multipliers),
-          partition functions-translational, rotational, vibrational and electronic partition functions,
-          calculation of thermodynamic properties in terms of partition functions, applications of partition
-          functions, heat capacity behaviour of solids-chemical equilibria and equilibrium constant in terms
-          of partition functions, Fermi-dirac statistics, distribution law and applications to metal,
-          bose-einstein statistics-distribution law and application to helium.
-        </p>
-        <div class="noob-box">
+<h3>B. Statistical thermodynamics</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Connecting atoms to bulk properties through counting</h4>
           <p>Statistical thermodynamics explains <em>why</em> thermodynamic laws work by counting how many ways energy can be distributed among molecules (microstates). The most probable distribution — Boltzmann distribution — dominates at equilibrium.</p>
@@ -570,7 +825,39 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> S = k ln W (Boltzmann) connects entropy to the number of microstates — statistical thermodynamics gives the molecular meaning behind every macroscopic thermodynamic quantity.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Catalysis and equilibrium constants</h5>
+            <p><span class="label">Why:</span> Reaction feasibility and yield depend on K, which statistical mechanics expresses through partition functions.</p>
+            <p><span class="label">How:</span> K = (Q_products/Q_reactants)(1/V)^Δν e^(−ΔE₀/kT) lets chemists predict ammonia synthesis yields from q_trans, q_rot, and q_vib of N₂, H₂, and NH₃ — guiding Haber-process temperature and pressure choices.</p>
+          </div>
+          <div class="app-item">
+            <h5>Semiconductor doping and Fermi level</h5>
+            <p><span class="label">Why:</span> Electrons in doped silicon obey Fermi–Dirac statistics because they are indistinguishable fermions.</p>
+            <p><span class="label">How:</span> The FD distribution f(E) = 1/(e^((E−μ)/kT) + 1) sets the Fermi energy and carrier concentration in n-type and p-type materials — the basis of transistor and solar-cell design.</p>
+          </div>
+          <div class="app-item">
+            <h5>Helium liquefaction and superfluidity</h5>
+            <p><span class="label">Why:</span> Below 2.17 K, liquid ⁴He becomes a Bose–Einstein condensate with extraordinary heat capacity and zero viscosity.</p>
+            <p><span class="label">How:</span> BE statistics predict the critical temperature for boson condensation; the Einstein/Debye heat-capacity models from partition functions explain why He II is used as a coolant in MRI magnets and particle accelerators.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          Concept of distribution, thermodynamic probability and most probable distribution, Ensemble
+          averaging, postulates of ensemble averaging, canonical, grand canonical and micro canonical
+          ensembles, corresponding distribution laws (Using Lagrange's method of undetermined multipliers),
+          partition functions-translational, rotational, vibrational and electronic partition functions,
+          calculation of thermodynamic properties in terms of partition functions, applications of partition
+          functions, heat capacity behaviour of solids-chemical equilibria and equilibrium constant in terms
+          of partition functions, Fermi-dirac statistics, distribution law and applications to metal,
+          bose-einstein statistics-distribution law and application to helium.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Canonical ensemble: fixed N, V, T; partition function <span class="math">Q = Σ gᵢ e^(−βεᵢ)</span>. Thermodynamic connections: <div class="math-block">A = −kT ln Q; U = −∂(ln Q)/∂β; S = k(ln Q + βU); P = kT(∂ln Q/∂V)_T</div> Factorisation: q = q_trans q_rot q_vib q_elec. Translational: q_trans = (2πmkT/h²)^(3/2) V. Rotor (linear): q_rot = 8π²IkT/(σh²). Vibrational: q_vib = e^(−hν/2kT)/(1 − e^(−hν/kT)). Equilibrium constant: K = (Q_products/Q_reactants)(1/V)^Δν e^(−ΔE₀/kT). Fermi–Dirac and Bose–Einstein distributions for low-T quantum gases.</p>
@@ -593,17 +880,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Forgetting symmetry number σ in rotational partition function (e.g., σ = 2 for homonuclear diatomic).</p>
         </div>
-
-        <h3>C. Non Equilibrium thermodynamics</h3>
-        <p>
-          Thermodynamic criteria for non-equilibrium states, entropy production and entropy flow, entropy
-          balance equations for different irreversible processes (e.g. heat flow, chemical reaction etc),
-          transformations of the generalized fluxes and forces, non-equilibrium stationary states,
-          phenomenological equations, microscopic reversibility and Onsager's reciprocity relations,
-          electrokinetic phenomena, diffusion, electric conduction, irreversible thermodynamics for biological
-          systems, coupled reactions.
-        </p>
-        <div class="noob-box">
+<h3>C. Non Equilibrium thermodynamics</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>What happens when systems are not at equilibrium</h4>
           <p>Classical thermodynamics deals with equilibrium — no net change. Non-equilibrium thermodynamics extends the framework to systems with flows: heat moving down a temperature gradient, ions diffusing, chemical reactions proceeding. Entropy is continuously produced in these irreversible processes.</p>
@@ -615,7 +893,37 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Near equilibrium, flux = L × force (Onsager) — this linear framework unifies diffusion, conduction, and chemical reaction kinetics under one thermodynamic umbrella.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real world</div>
+          <h4>Where this shows up outside the classroom</h4>
+          <div class="app-item">
+            <h5>Fuel cells and electrochemical energy conversion</h5>
+            <p><span class="label">Why:</span> Ion and electron flows in a fuel cell are coupled irreversible processes with continuous entropy production.</p>
+            <p><span class="label">How:</span> Phenomenological equations J_e = σE and J_ion = −D∇c relate electric current to potential gradient and diffusion to concentration gradient; Onsager cross-terms describe thermoelectric effects that limit conversion efficiency.</p>
+          </div>
+          <div class="app-item">
+            <h5>Biological ion pumps and coupled reactions</h5>
+            <p><span class="label">Why:</span> Living cells maintain non-equilibrium steady states by coupling ATP hydrolysis to ion transport against gradients.</p>
+            <p><span class="label">How:</span> The Na⁺/K⁺-ATPase uses chemical reaction flux to drive ionic flux (coupled phenomenological equations); local entropy production can be negative in the pump, but the cell plus surroundings still obey σ ≥ 0 overall.</p>
+          </div>
+          <div class="app-item">
+            <h5>Capillary electrophoresis in forensic and clinical labs</h5>
+            <p><span class="label">Why:</span> Separating DNA, proteins, or ions in a charged capillary involves coupled electric conduction and fluid flow.</p>
+            <p><span class="label">How:</span> The Helmholtz–Smoluchowski relation links electrophoretic mobility to ζ-potential; electroosmosis and streaming potential are reciprocal cross-effects predicted by Onsager's L_ij = L_ji reciprocity.</p>
+          </div>
+        </div>
+<div class="syllabus-scope">
+          <div class="syllabus-scope-label">Syllabus scope</div>
+          <p>
+          Thermodynamic criteria for non-equilibrium states, entropy production and entropy flow, entropy
+          balance equations for different irreversible processes (e.g. heat flow, chemical reaction etc),
+          transformations of the generalized fluxes and forces, non-equilibrium stationary states,
+          phenomenological equations, microscopic reversibility and Onsager's reciprocity relations,
+          electrokinetic phenomena, diffusion, electric conduction, irreversible thermodynamics for biological
+          systems, coupled reactions.
+        </p>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>Local entropy balance: <span class="math">dS/dt = −∇·J_s + σ</span> where σ ≥ 0 is entropy production. Near equilibrium, fluxes Jᵢ are linear functions of thermodynamic forces Xⱼ: <div class="math-block">Jᵢ = Σⱼ Lᵢⱼ Xⱼ</div> Examples: Fick's law J = −D∇c (force X = ∇(μ/T)); Fourier J_q = −κ∇T; Ohm J_e = σE. Onsager reciprocity Lᵢⱼ = Lⱼᵢ when forces and fluxes chosen canonically and microscopic reversibility holds. Coupled effects: Soret effect (thermal diffusion), Dufour effect. Stationary states: ∂(entropy)/∂t = 0 with continuous flows. Biological coupled reactions can have negative local entropy production if total system compensates.</p>
@@ -638,7 +946,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Assuming Onsager reciprocity always holds far from equilibrium — linear relations and Lᵢⱼ = Lⱼᵢ are valid only near equilibrium.</p>
         </div>
-      </section>
+</section>
 
       <nav class="article-nav">
         <a href="02-chy-804-spectroscopy.html" class="next"><span class="nav-label">Next →</span> CHY-804 Spectroscopy</a>

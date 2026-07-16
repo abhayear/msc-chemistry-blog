@@ -46,6 +46,17 @@
         </div>
       </header>
 
+      <div class="how-to-read">
+        <h2>Start here</h2>
+        <p>Spectroscopy is how we 'listen' to molecules with light and magnets — the same ideas behind IR labs, MRI, and crystal structures of drugs.</p>
+        <ol>
+          <li><strong>For beginners</strong> — plain-language idea first</li>
+          <li><strong>Real world</strong> — where you meet this outside exams</li>
+          <li><strong>Syllabus scope</strong> — official topic list</li>
+          <li><strong>Exam deep dive</strong> — when you are ready for MSc answers</li>
+        </ol>
+      </div>
+
       <section class="syllabus-unit">
         <div class="unit-header">
           <h2>1. Microwave Spectroscopy</h2>
@@ -72,7 +83,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Microwave spectra tell you bond lengths and molecular shape from how fast a polar molecule spins.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>Where rotational spectroscopy shows up outside the lab</h4>
+          <div class="app-item">
+            <h5>Weather radar and atmospheric remote sensing</h5>
+            <p><span class="label">Why:</span> Polar molecules in the atmosphere (H₂O, CO) have quantised rotational levels; measuring their microwave emission or absorption reveals temperature, humidity, and composition at altitude.</p>
+            <p><span class="label">How:</span> Satellite and ground-based radiometers tune to rotational transitions of water vapour and trace gases; line spacing and intensity follow the same rigid-rotor physics as laboratory microwave spectra.</p>
+          </div>
+          <div class="app-item">
+            <h5>Radio astronomy and interstellar chemistry</h5>
+            <p><span class="label">Why:</span> Cold molecular clouds emit at microwave frequencies; CO rotational lines are bright probes of mass and kinematics where visible light is blocked by dust.</p>
+            <p><span class="label">How:</span> Radio telescopes detect CO J = 1 → 0 and higher transitions; measured line spacing gives B and, via isotopic substitution, bond lengths of species never isolated on Earth.</p>
+          </div>
+          <div class="app-item">
+            <h5>Precision bond lengths in gas-phase chemistry</h5>
+            <p><span class="label">Why:</span> Microwave spectroscopy gives bond lengths to picometre accuracy without crystallisation — essential for benchmarking quantum-chemistry calculations.</p>
+            <p><span class="label">How:</span> Measure 2B from line spacing, compute I = h/(8π²B), then r = √(I/μ); isotopic substitution (e.g. <sup>12</sup>C → <sup>13</sup>C in CO) confirms assignments and refines r.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -107,7 +137,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Using frequency spacing as B instead of 2B, or forgetting that homonuclear diatomics (even if polar in excited states) are generally IR/microwave inactive in ground state due to zero permanent dipole.</p>
         </div>
-        <p>
+<p>
           Discussion on classification of molecules, molecular requirements for rotational spectra,
           the molecule as a rigid rotor, non-rigid rotor, effect of isotopic substitution on the
           transition frequencies, intensities, Stark effect, nuclear and electron spin interaction
@@ -140,7 +170,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> IR and Raman are complementary partners — a vibration strong in one may be weak or forbidden in the other.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>IR and Raman as complementary analytical tools</h4>
+          <div class="app-item">
+            <h5>FTIR quality control in manufacturing</h5>
+            <p><span class="label">Why:</span> Functional-group vibrations appear at predictable wavenumbers, so a quick IR fingerprint confirms identity and purity without destroying the sample.</p>
+            <p><span class="label">How:</span> FTIR instruments collect a full spectrum in seconds; software compares the sample to a reference library — deviations in C=O, O–H, or N–H bands flag impurities or wrong batches.</p>
+          </div>
+          <div class="app-item">
+            <h5>Raman spectroscopy in pharmaceuticals</h5>
+            <p><span class="label">Why:</span> Many drug crystals differ only in polymorph (same molecule, different packing); Raman sees symmetric lattice modes that IR may miss and works through blister-pack plastic.</p>
+            <p><span class="label">How:</span> Handheld Raman probes scan tablets on the production line; band positions and ratios distinguish polymorphs and detect counterfeit formulations without opening packaging.</p>
+          </div>
+          <div class="app-item">
+            <h5>Forensic and environmental dual-method analysis</h5>
+            <p><span class="label">Why:</span> A vibration inactive in IR may be strong in Raman (and vice versa); together they give a complete picture of unknown materials from fibres to pollutants.</p>
+            <p><span class="label">How:</span> Investigators run IR for polar groups (alcohols, amines) and Raman for symmetric stretches (C≡C, S–S); mutual exclusion in centrosymmetric samples guides which technique to trust for each band.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -174,9 +223,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Assuming every vibration appears in both IR and Raman — check symmetry and mutual exclusion before assigning bands.</p>
         </div>
-
-        <h3>A. Infrared Spectroscopy</h3>
-        <div class="noob-box">
+<h3>A. Infrared Spectroscopy</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>IR: feeling heat as molecular motion</h4>
           <p>
@@ -196,7 +244,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> No dipole change during vibration means no IR absorption — homonuclear diatomics like N<sub>2</sub> are IR-inactive.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>IR spectroscopy in everyday analysis</h4>
+          <div class="app-item">
+            <h5>FTIR quality control in pharma and chemicals</h5>
+            <p><span class="label">Why:</span> Every batch must match a certified reference; IR group frequencies give a pass/fail fingerprint faster and cheaper than full chromatography.</p>
+            <p><span class="label">How:</span> ATR-FTIR (attenuated total reflectance) presses a solid or liquid against a crystal; C=O near 1700 cm⁻¹, N–H near 3300 cm⁻¹, and fingerprint-region patterns confirm API identity in under a minute.</p>
+          </div>
+          <div class="app-item">
+            <h5>Atmospheric and greenhouse-gas monitoring</h5>
+            <p><span class="label">Why:</span> CO₂, CH₄, and N₂O absorb IR strongly; their vibrational bands are the physical basis of the greenhouse effect and of remote sensing of emissions.</p>
+            <p><span class="label">How:</span> Non-dispersive IR (NDIR) analysers use narrow filters on the asymmetric stretch of CO₂ (~2349 cm⁻¹); path length and Beer–Lambert law convert absorbance to ppm concentration.</p>
+          </div>
+          <div class="app-item">
+            <h5>Food authenticity and adulteration testing</h5>
+            <p><span class="label">Why:</span> Oils, honey, and spices have characteristic O–H, C–H, and ester bands; dilution or substitution shifts intensities and peak ratios detectably.</p>
+            <p><span class="label">How:</span> Portable FTIR compares olive oil, milk, or honey spectra to databases; extra C=O or altered triglyceride bands reveal sunflower-oil adulteration or watered-down products.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -229,7 +296,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Confusing wavenumber (cm⁻¹) with frequency (Hz) in the k = 4π²μν² formula — use consistent units with c.</p>
         </div>
-        <p>
+<p>
           Linear harmonic oscillator, the molecule as a vibrating rotor, vibrational energies of
           diatomic molecules, zero point energy, force constant and bond strength, anharmonicity,
           Morse potential energy diagram, vibration-rotation spectroscopy, P, Q, R branches,
@@ -240,7 +307,7 @@
         </p>
 
         <h3>B. Raman Spectroscopy</h3>
-        <div class="noob-box">
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Raman: scattered light that changes colour</h4>
           <p>
@@ -260,7 +327,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Raman measures inelastic scattering, not absorption — you detect light that comes back out of the sample.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>Raman spectroscopy beyond the textbook</h4>
+          <div class="app-item">
+            <h5>Pharmaceutical polymorph and formulation screening</h5>
+            <p><span class="label">Why:</span> Different crystal forms of the same drug have different solubility and bioavailability; Raman maps lattice vibrations sensitive to packing and hydrogen bonding.</p>
+            <p><span class="label">How:</span> Raman microscopy scans tablet cross-sections; peak shifts in C–C and ring modes reveal mixed polymorphs or unexpected form conversion during storage.</p>
+          </div>
+          <div class="app-item">
+            <h5>Art conservation and pigment identification</h5>
+            <p><span class="label">Why:</span> Museum curators must identify pigments non-destructively; Raman returns a molecular fingerprint from a microscopic spot on a painting or manuscript.</p>
+            <p><span class="label">How:</span> A laser focused through a microscope excites inorganic pigments (e.g. ultramarine, vermillion) and organic dyes; Stokes shifts identify compounds without sampling visible to the eye.</p>
+          </div>
+          <div class="app-item">
+            <h5>CARS microscopy in combustion and biology</h5>
+            <p><span class="label">Why:</span> Coherent anti-Stokes Raman gives strong, directional signals from specific bonds — ideal for imaging C–H-rich fuel zones or lipid droplets in living cells.</p>
+            <p><span class="label">How:</span> Two pulsed lasers tuned so ω₁ + ω₂ − ω₃ matches a target vibrational frequency (e.g. 2845 cm⁻¹ for CH₂); the anti-Stokes beam is detected for real-time 3D chemical maps.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -293,7 +379,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Applying IR selection rules (ΔJ = ±1) to Raman — rotational Raman uses ΔJ = ±2.</p>
         </div>
-        <p>
+<p>
           Classical and quantum theories of Raman effect, pure rotational, vibrational and
           vibrational-rotational Raman spectra, selection rules, mutual exclusion principle,
           Resonance Raman spectroscopy, coherent anti Stokes Raman spectroscopy (CARS).
@@ -326,7 +412,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Electronic spectroscopy answers "which orbitals are involved?" — the foundation for understanding colour and photochemistry.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>Electronic spectroscopy in technology and daily life</h4>
+          <div class="app-item">
+            <h5>UV–visible spectroscopy in analytical labs</h5>
+            <p><span class="label">Why:</span> Many drugs, dyes, and pollutants have strong π → π* or charge-transfer bands; absorbance at λ_max is proportional to concentration via Beer–Lambert law.</p>
+            <p><span class="label">How:</span> UV–vis spectrometers scan 200–800 nm; calibration curves at λ_max quantify paracetamol in tablets, nitrate in water, or protein (280 nm) in biochemistry workflows.</p>
+          </div>
+          <div class="app-item">
+            <h5>Sunscreen SPF and photoprotection testing</h5>
+            <p><span class="label">Why:</span> UV-B (280–320 nm) causes sunburn; organic filters and inorganic nanoparticles absorb or scatter electronic transitions in that region — SPF ratings depend on measured UV attenuation.</p>
+            <p><span class="label">How:</span> Diffuse-transmittance spectroscopy measures absorbance across UV-A and UV-B; integrated area under the curve, weighted by erythemal action spectrum, yields the labelled SPF value.</p>
+          </div>
+          <div class="app-item">
+            <h5>Solar cells and photochemistry</h5>
+            <p><span class="label">Why:</span> Photovoltaic and photosynthetic systems convert electronic excitation to charge separation or chemical fuel; Franck–Condon and selection rules govern which transitions harvest sunlight efficiently.</p>
+            <p><span class="label">How:</span> Action spectra (current vs wavelength) map absorbed photons to device response; tuning conjugation length shifts λ_max toward the solar spectrum — the same MO picture as molecular UV–vis bands.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -357,9 +462,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Stating Franck–Condon means nuclei do not move at all — they do not adjust <em>during</em> the transition, but the equilibrium geometry differs in the excited state.</p>
         </div>
-
-        <h3>A. Atomic Spectroscopy</h3>
-        <div class="noob-box">
+<h3>A. Atomic Spectroscopy</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>One atom, many sharp lines</h4>
           <p>
@@ -379,7 +483,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Atomic spectra are sharp because isolated atoms have no bonds to complicate the energy levels.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>Atomic line spectra in analysis and industry</h4>
+          <div class="app-item">
+            <h5>Flame tests and atomic absorption spectroscopy (AAS)</h5>
+            <p><span class="label">Why:</span> Each element has unique electronic transitions (Na D-lines, H Balmer series); sharp lines give elemental fingerprints at trace levels in water, soil, and blood.</p>
+            <p><span class="label">How:</span> AAS passes element-specific lamp light through an atomised sample; absorption at the characteristic λ (e.g. 589 nm for Na) quantifies metal concentration in clinical and environmental labs.</p>
+          </div>
+          <div class="app-item">
+            <h5>Neon signs, sodium lamps, and lighting</h5>
+            <p><span class="label">Why:</span> Gas-discharge tubes excite atoms electrically; electrons cascade through quantised levels and emit visible photons — the same term symbols and selection rules from the syllabus.</p>
+            <p><span class="label">How:</span> Neon glows red-orange from 2p → 2s transitions; low-pressure sodium street lamps emit the intense 589 nm doublet — engineered to match atomic emission wavelengths.</p>
+          </div>
+          <div class="app-item">
+            <h5>Stellar and astronomical spectroscopy</h5>
+            <p><span class="label">Why:</span> Starlight is atomic absorption/emission at enormous distance; Rydberg formulas and fine structure identify chemical composition and temperature of stars and interstellar gas.</p>
+            <p><span class="label">How:</span> Telescopes with diffraction gratings record H, He, and metal lines; redshift of known lines (Hα at 656 nm) measures recession velocity — foundational to cosmology.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -414,13 +537,13 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Forgetting ΔS = 0 forbids singlet–triplet transitions in light atoms — weak phosphorescence is a different mechanism.</p>
         </div>
-        <p>
+<p>
           Energies of atomic orbitals, vector representation of momenta and vector coupling,
           spectra of hydrogen atom and alkali metal atoms.
         </p>
 
         <h3>B. Molecular Spectroscopy</h3>
-        <div class="noob-box">
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>Molecules absorb in broad bands</h4>
           <p>
@@ -441,7 +564,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Molecular electronic spectra are wider than atomic lines because vibrations and solvent interactions spread the energy levels.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>Molecular electronic spectra in colour and imaging</h4>
+          <div class="app-item">
+            <h5>Fluorescence microscopy and biosensors</h5>
+            <p><span class="label">Why:</span> Fluorescent dyes and proteins (GFP) absorb UV–vis light and emit at longer wavelength via fast S₁ → S₀ transitions — Jablonski diagrams explain brightness and photobleaching.</p>
+            <p><span class="label">How:</span> Confocal microscopes excite at λ_abs and filter emitted light; tagged antibodies or genetically encoded fluorophores map proteins and ions in living cells in real time.</p>
+          </div>
+          <div class="app-item">
+            <h5>Dyes, pigments, and colour chemistry</h5>
+            <p><span class="label">Why:</span> Conjugated π systems and charge-transfer bands determine what wavelength is absorbed — and therefore what colour we see — in textiles, inks, and food colourants.</p>
+            <p><span class="label">How:</span> Chemists tune λ_max by extending conjugation or adding donor–acceptor groups; UV–vis confirms batch colour consistency and helps design safer, light-fast dyes.</p>
+          </div>
+          <div class="app-item">
+            <h5>Transition-metal complexes in medicine and materials</h5>
+            <p><span class="label">Why:</span> d–d and LMCT bands make many metal complexes coloured and photoactive — cisplatin analogues, MRI contrast agents, and solar dyes all rely on controlled electronic transitions.</p>
+            <p><span class="label">How:</span> Spectroelectrochemistry tracks MLCT bands during redox cycles; intensity and λ_max shifts reveal ligand exchange, drug activation, or degradation during storage.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -472,7 +614,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Assigning all coloured organic compounds to π→π* — check n→π* carbonyl bands and solvent polarity effects on n→π* blue shift.</p>
         </div>
-        <p>
+<p>
           Energy levels, molecular orbitals, vibronic transitions, vibrational progressions and
           geometry of the excited states, Franck-Condon principle, electronic spectra of polyatomic
           molecules, emission spectra, radiative and non-radiative decay, internal conversion,
@@ -506,7 +648,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> NMR tells you <em>who</em> is next to <em>whom</em> in a molecule — connectivity and environment, not just mass like MS.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>Magnetic resonance from bench to clinic</h4>
+          <div class="app-item">
+            <h5>MRI — medical imaging via proton NMR</h5>
+            <p><span class="label">Why:</span> Water protons in tissue have slightly different Larmor frequencies depending on chemical environment; spatial encoding of those signals builds anatomical images without ionising radiation.</p>
+            <p><span class="label">How:</span> Strong B₀ plus gradient coils tag position; RF pulses flip spins and the FID is Fourier-transformed; T₁ and T₂ contrast distinguish fat, muscle, tumours, and blood flow.</p>
+          </div>
+          <div class="app-item">
+            <h5>FT-NMR structure elucidation in drug discovery</h5>
+            <p><span class="label">Why:</span> Before a new compound can be tested biologically, chemists must prove its connectivity — NMR gives atom-by-atom maps faster than X-ray for most organic molecules.</p>
+            <p><span class="label">How:</span> 2D methods (COSY, HSQC, HMBC) trace bonds through J-coupling and <sup>1</sup>H–<sup>13</sup>C correlations; FT-NMR collects full spectra in minutes from milligram samples.</p>
+          </div>
+          <div class="app-item">
+            <h5>NQR screening for explosives and contraband</h5>
+            <p><span class="label">Why:</span> Nitrogen-rich explosives (RDX, HMX) contain <sup>14</sup>N with quadrupole coupling in rigid crystals — distinct NQR frequencies act as a molecular signature without opening luggage.</p>
+            <p><span class="label">How:</span> Portal scanners broadcast RF near known <sup>14</sup>N NQR lines; a match triggers alarm — same quadrupole Hamiltonian as in the syllabus, applied at security checkpoints.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -537,9 +698,8 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Claiming NQR uses no magnetic field ever — stray fields and Zeeman perturbations can split NQR lines in practice.</p>
         </div>
-
-        <h3>A. Nuclear Magnetic Resonance Spectroscopy</h3>
-        <div class="noob-box">
+<h3>A. Nuclear Magnetic Resonance Spectroscopy</h3>
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>NMR: each proton has an address on a chart</h4>
           <p>
@@ -560,7 +720,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> Integration tells you how many protons; chemical shift tells you the functional group; splitting tells you the neighbours.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>NMR as the chemist's primary structural tool</h4>
+          <div class="app-item">
+            <h5>MRI in hospitals and research</h5>
+            <p><span class="label">Why:</span> Clinical MRI is spatially resolved <sup>1</sup>H NMR of body water; chemical shift and relaxation differences between tissues create contrast for diagnosis.</p>
+            <p><span class="label">How:</span> Superconducting magnets (1.5–7 T) plus pulse sequences (spin-echo, diffusion-weighted) encode proton density and T₂; radiologists read cross-sectional images of brain, joints, and organs.</p>
+          </div>
+          <div class="app-item">
+            <h5>Pharmaceutical structure verification and impurity profiling</h5>
+            <p><span class="label">Why:</span> Regulatory filings require confirmed structure and quantified impurities; NMR integration, δ, and J values uniquely fingerprint each batch of API.</p>
+            <p><span class="label">How:</span> qNMR uses an internal standard (e.g. maleic acid) for absolute quantitation; <sup>13</sup>C and 2D spectra catch misassigned stereochemistry before human trials.</p>
+          </div>
+          <div class="app-item">
+            <h5>Metabolomics and in vivo magnetic resonance spectroscopy (MRS)</h5>
+            <p><span class="label">Why:</span> Disease alters concentrations of lactate, choline, and N-acetylaspartate in tissue; in situ NMR detects metabolite ratios without biopsy.</p>
+            <p><span class="label">How:</span> MRS on MRI scanners collects spectra from a voxel inside the brain or tumour; chemical shifts at ~1.3 ppm (lactate) and ~3.2 ppm (choline) guide oncology and neurology decisions.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -592,7 +771,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Using n+1 when protons are not chemically equivalent or when long-range (4J, 5J) coupling is ignored — check symmetry and coupling tree.</p>
         </div>
-        <p>
+<p>
           Nuclear spin, nuclear resonance, saturation, shielding of magnetic nuclei, chemical shift
           and its measurements, factors influencing chemical shift, deshielding, spin-spin
           interactions, factors influencing coupling constant &ldquo;J&rdquo;, classification (AX, A<sub>2</sub>,
@@ -602,7 +781,7 @@
         </p>
 
         <h3>B. Nuclear Quadrupole Resonance Spectroscopy</h3>
-        <div class="noob-box">
+<div class="noob-box">
           <div class="noob-label">For beginners</div>
           <h4>NQR: when the electric field does the work</h4>
           <p>
@@ -623,7 +802,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> NQR is most useful for solids where the electric field gradient is fixed and large — gases and liquids often give broad or absent signals.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>NQR in security, pharma, and materials</h4>
+          <div class="app-item">
+            <h5>Explosives and narcotics detection</h5>
+            <p><span class="label">Why:</span> Military and commercial explosives are rich in <sup>14</sup>N; their quadrupole coupling constants in crystalline form produce RF signatures absent from most benign luggage contents.</p>
+            <p><span class="label">How:</span> Fixed-frequency NQR coils scan for RDX (~3.4 MHz) and TNT lines; a positive match triggers secondary screening — no ionising radiation, unlike X-ray baggage scanners alone.</p>
+          </div>
+          <div class="app-item">
+            <h5>Polymorph monitoring in chlorine- and nitrogen-containing drugs</h5>
+            <p><span class="label">Why:</span> Different crystal forms change the electric field gradient at <sup>35</sup>Cl or <sup>14</sup>N sites, shifting NQR frequencies — a direct probe of solid-state form without dissolving the sample.</p>
+            <p><span class="label">How:</span> Benchtop NQR compares tablet spectra to reference frequencies for each approved polymorph; deviations warn of manufacturing process drift or stability failure.</p>
+          </div>
+          <div class="app-item">
+            <h5>Phase transitions and hydrogen-bond studies in solids</h5>
+            <p><span class="label">Why:</span> At a phase transition the lattice rearranges, changing V_zz at quadrupolar nuclei; NQR frequency jumps track order–disorder and hydrogen-bond strength in crystals.</p>
+            <p><span class="label">How:</span> Temperature-dependent NQR of <sup>2</sup>H in deuterated materials maps hydrogen-bond networks; discontinuities in χ at T_c confirm structural phase changes for ferroelectrics and pharmaceuticals.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -655,7 +853,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Assuming all nuclei with I &gt; ½ give useful NQR — need sufficiently large Q and static EFG (often I = 1 or 3/2 in rigid lattices).</p>
         </div>
-        <p>
+<p>
           Quadrupole nuclei, quadrupole moments, electric field gradient, coupling constant,
           splitting, applications.
         </p>
@@ -687,7 +885,26 @@
           </ul>
           <p class="remember"><strong>Remember:</strong> X-ray diffraction gives atomic-level 3D structures — the gold standard for knowing where every atom sits in a crystal.</p>
         </div>
-        <div class="exam-dive">
+<div class="real-world">
+          <div class="rw-label">Real-world connection</div>
+          <h4>X-ray diffraction in structure determination</h4>
+          <div class="app-item">
+            <h5>Pharmaceutical crystal structures and polymorph patenting</h5>
+            <p><span class="label">Why:</span> Drug efficacy and patent life often depend on the exact crystal form; single-crystal X-ray gives atomic coordinates for regulatory filings and IP protection.</p>
+            <p><span class="label">How:</span> Crystals are mounted on a diffractometer; Bragg reflections are indexed, phased, and refined to R-factors below ~5%; absolute configuration from anomalous dispersion confirms the marketed enantiomer.</p>
+          </div>
+          <div class="app-item">
+            <h5>Protein crystallography and drug design</h5>
+            <p><span class="label">Why:</span> Knowing the 3D structure of an enzyme or receptor at atomic resolution guides where a drug molecule should bind — the basis of structure-based drug discovery.</p>
+            <p><span class="label">How:</span> Synchrotron X-rays hit protein crystals; structure factors yield electron density maps; Ramachandran plots validate backbone geometry before depositing structures in the Protein Data Bank.</p>
+          </div>
+          <div class="app-item">
+            <h5>Powder XRD for materials QC and mineral identification</h5>
+            <p><span class="label">Why:</span> Every crystalline phase has a unique Debye–Scherrer ring pattern; rapid identification needs no single crystal — ideal for cement, catalysts, and ore analysis.</p>
+            <p><span class="label">How:</span> Powder diffractometers scan 2θ and match peak positions to ICDD reference cards; systematic absences and unit-cell refinement distinguish polymorphs on the production floor in minutes.</p>
+          </div>
+        </div>
+<div class="exam-dive">
           <div class="exam-label">Master's exam deep dive</div>
           <h4>Core theory (exam-ready)</h4>
           <p>
@@ -721,7 +938,7 @@
           </div>
           <p class="trap"><strong>Common trap:</strong> Using θ instead of 2θ in Bragg's law or sin — powder data quote 2θ; convert before applying nλ = 2d sin θ.</p>
         </div>
-        <p>
+<p>
           Bragg condition, Miller indices, Laue method, Bragg method, Debye-Scherrer method of
           X-ray structural analysis of crystals, index reflections, identification of unit cells
           from systematic absences in diffraction pattern, Structure of simple lattices and X-ray

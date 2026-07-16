@@ -581,6 +581,65 @@ nav a:hover, nav a.active { color: var(--text-primary); }
   margin: 0.75rem 0;
 }
 
+/* How to read this subject */
+.how-to-read {
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.4rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.how-to-read h2 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem;
+}
+
+.how-to-read p {
+  margin: 0 0 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.how-to-read ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.how-to-read li { margin-bottom: 0.4rem; }
+
+.how-to-read strong { color: var(--text-primary); }
+
+/* Soft syllabus block (comes after beginner + real world) */
+.syllabus-scope {
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.2rem;
+  background: rgba(148, 163, 184, 0.06);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+
+.syllabus-scope-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.syllabus-scope p,
+.syllabus-scope ol,
+.syllabus-scope ul {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
 /* Real-world connections */
 .real-world {
   margin: 0 0 2.25rem;
